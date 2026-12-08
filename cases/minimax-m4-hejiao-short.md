@@ -1,6 +1,6 @@
 # MiniMax M4 实验短片《合焦》
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/minimax-m4-hejiao-short
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/minimax-m4-hejiao-short
 
 作者用 MiniMax M4 按一条长提示词生成约 90 秒实验动画《合焦》，画面套在书法风格的相机取景器里，有水墨与对焦框。
 
@@ -59,11 +59,11 @@
 
 ## Output
 
-[![MiniMax M4 实验短片《合焦》 — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-hejiao-short/cover-564e7ed2c4e5.jpg)](https://www.evalcases.com/cases/minimax-m4-hejiao-short)
+[![MiniMax M4 实验短片《合焦》 — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-hejiao-short/cover-564e7ed2c4e5.jpg)](https://www.evalcases.com/cases/minimax-m4-hejiao-short)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-hejiao-short)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minimax-m4-hejiao-short)
 
 ---
-[Original post](https://x.com/PMbackttfuture/status/2128514068038484228) by @PMbackttfuture · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-hejiao-short)
+[Original post](https://x.com/PMbackttfuture/status/2128514068038484228) by @PMbackttfuture · added to VibeBench on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-hejiao-short)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._

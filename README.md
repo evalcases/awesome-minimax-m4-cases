@@ -2,11 +2,11 @@
 
 > “Scaling Intelligence Under Compute Constraints” — [MiniMax](https://x.com/MiniMax_AI/status/2128508504067436763)
 
-The best real-world MiniMax M4 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+The best real-world MiniMax M4 outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** MiniMax  
 **Released:** 2026-12-03  
-**On EvalCases:** https://www.evalcases.com/models/minimax-m4
+**On VibeBench:** https://www.evalcases.com/models/minimax-m4
 
 ## Cases (20)
 
@@ -50,21 +50,21 @@ MiniMax M4 side by side with other models. Each comparison also appears in the o
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego"><img src="assets/thumbs/noclipepe-qwen4-35b-m4-neon-ecto-1-lego.jpg" width="200" alt="Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1"></a><br><a href="comparisons/noclipepe-qwen4-35b-m4-neon-ecto-1-lego.md">Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1</a> · 👍 265</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa"><img src="assets/thumbs/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa.jpg" width="200" alt="MiniMax M4 vs Opus 5.6: Chocolate Santa"></a><br><a href="comparisons/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa.md">MiniMax M4 vs Opus 5.6: Chocolate Santa</a> · 👍 323</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa"><img src="assets/thumbs/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa.jpg" width="200" alt="MiniMax M4 vs Opus 5.6: Chocolate Santa"></a><br><a href="comparisons/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa.md">MiniMax M4 vs Opus 5.6: Chocolate Santa</a> · 👍 329</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-opus-5-5-mellow-playground"><img src="assets/thumbs/minimax-m4-vs-opus-5-5-mellow-playground.jpg" width="200" alt="Mellow Character Playground: MiniMax M4 vs Claude Opus 5.5"></a><br><a href="comparisons/minimax-m4-vs-opus-5-5-mellow-playground.md">Mellow Character Playground: MiniMax M4 vs Claude Opus 5.5</a> · 👍 235</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike"><img src="assets/thumbs/minimax-m4-vs-gemini-4-neon-peacock-bike.jpg" width="200" alt="Peacock on a Bicycle: MiniMax M4 vs Gemini 4 Neon"></a><br><a href="comparisons/minimax-m4-vs-gemini-4-neon-peacock-bike.md">Peacock on a Bicycle: MiniMax M4 vs Gemini 4 Neon</a> · 👍 173</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models"><img src="assets/thumbs/alicankiraz0-port-crane-chess-four-models.jpg" width="200" alt="MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess"></a><br><a href="comparisons/alicankiraz0-port-crane-chess-four-models.md">MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess</a> · 👍 107</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike"><img src="assets/thumbs/minimax-m4-vs-gemini-4-neon-peacock-bike.jpg" width="200" alt="Peacock on a Bicycle: MiniMax M4 vs Gemini 4 Neon"></a><br><a href="comparisons/minimax-m4-vs-gemini-4-neon-peacock-bike.md">Peacock on a Bicycle: MiniMax M4 vs Gemini 4 Neon</a> · 👍 173</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park"><img src="assets/thumbs/rezait00-minimax-m4-vs-opus-5-5-light-park.jpg" width="200" alt="MiniMax M4 vs Opus 5.5 vs Gemini 4 Neon vs GPT-6.2 Astra: Light Park"></a><br><a href="comparisons/rezait00-minimax-m4-vs-opus-5-5-light-park.md">MiniMax M4 vs Opus 5.5 vs Gemini 4 Neon vs GPT-6.2 Astra: Light Park</a> · 👍 112</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/octoberry-minimax-m4-vs-opus-5-5-animated-svg"><img src="assets/thumbs/octoberry-minimax-m4-vs-opus-5-5-animated-svg.jpg" width="200" alt="MiniMax M4 vs Opus 5.5 Animated SVG"></a><br><a href="comparisons/octoberry-minimax-m4-vs-opus-5-5-animated-svg.md">MiniMax M4 vs Opus 5.5 Animated SVG</a> · 👍 152</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden"><img src="assets/thumbs/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden.jpg" width="200" alt="Gemini 4 Neon vs MiniMax M4 West Pagoda Garden"></a><br><a href="comparisons/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden.md">Gemini 4 Neon vs MiniMax M4 West Pagoda Garden</a> · 👍 149</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally"><img src="assets/thumbs/explorax-minimax-m4-vs-opus-5-5-halftone-rally.jpg" width="200" alt="MiniMax M4 vs Opus 5.5: Halftone Rally Comic Racer"></a><br><a href="comparisons/explorax-minimax-m4-vs-opus-5-5-halftone-rally.md">MiniMax M4 vs Opus 5.5: Halftone Rally Comic Racer</a> · 👍 85</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/explorax-minimax-m4-vs-opus-5-5-halftone-rally"><img src="assets/thumbs/explorax-minimax-m4-vs-opus-5-5-halftone-rally.jpg" width="200" alt="MiniMax M4 vs Opus 5.5: Halftone Rally Comic Racer"></a><br><a href="comparisons/explorax-minimax-m4-vs-opus-5-5-halftone-rally.md">MiniMax M4 vs Opus 5.5: Halftone Rally Comic Racer</a> · 👍 85</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly"><img src="assets/thumbs/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly.jpg" width="200" alt="MiniMax M4 vs Opus 5.6: Viking Fjord Jelly"></a><br><a href="comparisons/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly.md">MiniMax M4 vs Opus 5.6: Viking Fjord Jelly</a> · 👍 61</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican"><img src="assets/thumbs/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican.jpg" width="200" alt="MiniMax M4 vs Opus 5.5: Papercraft Pelican World"></a><br><a href="comparisons/gmi-cloud-m4-vs-opus-5-5-papercraft-pelican.md">MiniMax M4 vs Opus 5.5: Papercraft Pelican World</a> · 👍 93</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender"><img src="assets/thumbs/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender.jpg" width="200" alt="Fable 5.2 vs MiniMax M4: Gummy Bear Bartender"></a><br><a href="comparisons/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender.md">Fable 5.2 vs MiniMax M4: Gummy Bear Bartender</a> · 👍 65</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models"><img src="assets/thumbs/alicankiraz0-port-crane-chess-four-models.jpg" width="200" alt="MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess"></a><br><a href="comparisons/alicankiraz0-port-crane-chess-four-models.md">MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess</a> · 👍 107</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship"><img src="assets/thumbs/minimax-m4-vs-gpt-6-2-astra-spaceship.jpg" width="200" alt="MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships"></a><br><a href="comparisons/minimax-m4-vs-gpt-6-2-astra-spaceship.md">MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships</a> · 👍 32</td>
@@ -74,7 +74,7 @@ MiniMax M4 side by side with other models. Each comparison also appears in the o
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
 
 ## Credit and removal
 

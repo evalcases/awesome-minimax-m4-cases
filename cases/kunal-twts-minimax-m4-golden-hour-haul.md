@@ -1,6 +1,6 @@
 # MiniMax M4 Golden Hour Haul Forest Delivery
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul
 
 kunal_twts had MiniMax M4 build a top-down browser game in 4 hours 8 minutes, in which a red pickup carries eight loose crates down about 750 m of forest road, held only by physics.
 
@@ -100,13 +100,13 @@ restart.
 
 ## Output
 
-[![MiniMax M4 Golden Hour Haul Forest Delivery — watch on EvalCases](https://files.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul/x-image-2ea3ee031d58.jpg)](https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul)
+[![MiniMax M4 Golden Hour Haul Forest Delivery — watch on VibeBench](https://files.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul/x-image-2ea3ee031d58.jpg)](https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul)
 
 **Note:** 作者写在 5 小时时限内用了 4:08 完成。
 
 ---
-[Original post](https://x.com/kunal_twts/status/2129636806434132410) by @kunal_twts · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul)
+[Original post](https://x.com/kunal_twts/status/2129636806434132410) by @kunal_twts · added to VibeBench on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._

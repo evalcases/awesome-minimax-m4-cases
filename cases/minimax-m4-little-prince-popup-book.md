@@ -1,6 +1,6 @@
 # The Little Prince Interactive Pop-up Book
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book
 
 MiniMax M4 早期访问下做出可在浏览器里翻页、拉页签的《小王子》互动立体书。
 
@@ -19,13 +19,13 @@ MiniMax M4 早期访问下做出可在浏览器里翻页、拉页签的《小王
 
 ## Output
 
-[![The Little Prince Interactive Pop-up Book — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-little-prince-popup-book/cover-2d7934c7af62.jpg)](https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book)
+[![The Little Prince Interactive Pop-up Book — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-little-prince-popup-book/cover-2d7934c7af62.jpg)](https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book)
 
 **Note:** 作者写明 early access to MiniMax M4。有纸艺切刻、翻页、隐藏星星和拉页签交互。提示词未提供。
 
 ---
-[Original post](https://x.com/alannnfx/status/2128504525007048931) by @alannnfx · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book)
+[Original post](https://x.com/alannnfx/status/2128504525007048931) by @alannnfx · added to VibeBench on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._

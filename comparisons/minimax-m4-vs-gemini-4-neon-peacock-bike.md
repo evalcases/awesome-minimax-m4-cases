@@ -1,6 +1,6 @@
 # Peacock on a Bicycle: MiniMax M4 vs Gemini 4 Neon
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike
 
 The same peacock-on-a-bicycle test, shown top to bottom. MiniMax M4 is on top and Gemini 4 Neon is on the bottom.
 
@@ -13,9 +13,9 @@ The same peacock-on-a-bicycle test, shown top to bottom. MiniMax M4 is on top an
 
 ## Side-by-side output
 
-[![Peacock on a Bicycle: MiniMax M4 vs Gemini 4 Neon — watch on EvalCases](../assets/minimax-m4-vs-gemini-4-neon-peacock-bike.jpg)](https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike)
+[![Peacock on a Bicycle: MiniMax M4 vs Gemini 4 Neon — watch on VibeBench](../assets/minimax-m4-vs-gemini-4-neon-peacock-bike.jpg)](https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike)
 
 ## What the author said
 
@@ -26,6 +26,6 @@ The same peacock-on-a-bicycle test, shown top to bottom. MiniMax M4 is on top an
 > which one did a better job?
 
 ---
-[Original post](https://x.com/SahilPanhotra/status/2128545927229288934) by @SahilPanhotra · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike)
+[Original post](https://x.com/SahilPanhotra/status/2128545927229288934) by @SahilPanhotra · added to VibeBench on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._

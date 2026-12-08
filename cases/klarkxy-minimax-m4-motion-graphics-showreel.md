@@ -1,6 +1,6 @@
 # MiniMax M4 Motion Graphics Showreel
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel
 
 klarkxy 用 KoKoQwQ46 分享的提示词，让 MiniMax M4 做了一段 15 秒动态图形 showreel，用时 1 小时 7 分 22 秒。
 
@@ -19,15 +19,15 @@ Create a bold, dynamic 15-second motion graphics showreel that feels like the ul
 
 ## Output
 
-[![MiniMax M4 Motion Graphics Showreel — watch on EvalCases](https://files.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel/x-image-2239c992f550.jpg)](https://www.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel)
+[![MiniMax M4 Motion Graphics Showreel — watch on VibeBench](https://files.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel/x-image-2239c992f550.jpg)](https://www.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel)
 
 **Run metrics:** total 4042.0s
 
 **Note:** 原帖写明用时 1 小时 7 分 22 秒，平均 135 token/s，一共消耗 30.1M Token。
 
 ---
-[Original post](https://x.com/klarkxy/status/2128518135653486729) by @klarkxy · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel)
+[Original post](https://x.com/klarkxy/status/2128518135653486729) by @klarkxy · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._
