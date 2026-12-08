@@ -1,3 +1,5 @@
+<a href="https://www.evalcases.com/models/minimax-m4"><img src="assets/banner.png" width="100%" alt="MiniMax M4 examples &amp; prompts on VibeBench"></a>
+
 # Awesome MiniMax M4 cases: examples & prompts
 
 > “Scaling Intelligence Under Compute Constraints” — [MiniMax](https://x.com/MiniMax_AI/status/2128508504067436763)
