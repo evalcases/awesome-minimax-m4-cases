@@ -1,0 +1,27 @@
+# MiniMax M4 互动视觉小说 The Unsent Letter
+
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel
+
+作者用 MiniMax M4 做了一部互动视觉小说，标题页是《The Unsent Letter》，有发黄纸张和打字机风格的界面按钮。
+
+| | |
+|---|---|
+| Model | [MiniMax M4](../README.md) |
+| Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
+| Author | [@codedailyML](https://x.com/codedailyML) |
+| Original post | 69k views · 252 likes · 46 reposts · 3 replies (as of 2026-12-07) |
+
+## Prompt
+
+```text
+未提供
+```
+
+## Output
+
+▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel) · [Video file](https://files.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel/x-video-38bbe76e7689.mp4)
+
+---
+[Original post](https://x.com/codedailyML/status/2128515774075789521) by @codedailyML · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._
