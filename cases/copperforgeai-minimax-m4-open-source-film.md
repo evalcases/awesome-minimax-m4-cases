@@ -9,7 +9,7 @@ CopperForgeAI posted a MiniMax M4 clip made from a direct prompt, dedicating the
 | Model | [MiniMax M4](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@CopperForgeAI](https://x.com/CopperForgeAI) |
-| Original post | 15k views · 144 likes · 4 reposts · 10 replies (as of 2026-12-07) |
+| Original post | 16k views · 145 likes · 4 reposts · 18 bookmarks · 10 replies (as of 2026-12-08) |
 
 ## Output
 
