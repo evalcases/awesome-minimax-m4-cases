@@ -13,7 +13,7 @@
 
 ## Output
 
-[![MiniMax M4 Max 代码动画短片《Where the Ocean Remembers》 — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-max-ocean-remembers/x-image-717036fb0f16.jpg)](https://www.evalcases.com/cases/minimax-m4-max-ocean-remembers)
+[![MiniMax M4 Max 代码动画短片《Where the Ocean Remembers》 — watch on EvalCases](../assets/minimax-m4-max-ocean-remembers.jpg)](https://www.evalcases.com/cases/minimax-m4-max-ocean-remembers)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-max-ocean-remembers)
 

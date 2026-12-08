@@ -13,7 +13,7 @@ AYi_AInotes had MiniMax M4 make a 48-second self-introduction that explains the 
 
 ## Output
 
-[![MiniMax M4 48-Second Self-Introduction — watch on EvalCases](https://files.evalcases.com/cases/ayi-ainotes-minimax-m4-self-intro/x-image-a453e70b5b41.jpg)](https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-self-intro)
+[![MiniMax M4 48-Second Self-Introduction — watch on EvalCases](../assets/ayi-ainotes-minimax-m4-self-intro.jpg)](https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-self-intro)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-self-intro)
 
