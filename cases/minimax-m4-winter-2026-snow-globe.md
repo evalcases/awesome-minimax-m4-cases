@@ -13,9 +13,9 @@
 
 ## Output
 
-[![MiniMax M4 生成的 Winter 2026 雪景水晶球 — play on EvalCases](https://files.evalcases.com/cases/minimax-m4-winter-2026-snow-globe/x-image-1fd96771048e.jpg)](https://www.evalcases.com/cases/minimax-m4-winter-2026-snow-globe)
+[![MiniMax M4 生成的 Winter 2026 雪景水晶球 — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-winter-2026-snow-globe/x-image-1fd96771048e.jpg)](https://www.evalcases.com/cases/minimax-m4-winter-2026-snow-globe)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-winter-2026-snow-globe) · [Video file](https://files.evalcases.com/cases/minimax-m4-winter-2026-snow-globe/x-video-8e1c354b7e40.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-winter-2026-snow-globe)
 
 ---
 [Original post](https://x.com/CommandCodeAI/status/2128615551941652583) by @CommandCodeAI · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-winter-2026-snow-globe)

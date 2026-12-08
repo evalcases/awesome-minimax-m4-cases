@@ -19,7 +19,9 @@ MiniMax M4 内测生成都市落日版鹊鸛骑自行车动画，作者描述运
 
 ## Output
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-sunset-city-pelican) · [Video file](https://files.evalcases.com/cases/minimax-m4-sunset-city-pelican/x-video-354d33e9748e.mp4)
+[![Urban Sunset Pelican Bicycle — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-sunset-city-pelican/cover-6c1b04c5ba3e.jpg)](https://www.evalcases.com/cases/minimax-m4-sunset-city-pelican)
+
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-sunset-city-pelican)
 
 **Note:** 作者写明 MiniMax M4 内测。提示词未给出。
 

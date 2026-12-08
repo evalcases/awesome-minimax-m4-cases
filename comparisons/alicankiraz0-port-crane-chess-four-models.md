@@ -13,9 +13,9 @@ AlicanKiraz0 gave four models the same offline HTML Port Crane Chess task: three
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess — play on EvalCases](https://files.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models/x-image-7938e7ffce86.jpg)](https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models)
+[![MiniMax M4 vs Qwen4-35B-A3B vs Amazon Ergo 1.0 vs DeepSeek V4.1 Flash: Port Crane Chess — watch on EvalCases](https://files.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models/x-image-7938e7ffce86.jpg)](https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models) · [Video file](https://files.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models/x-video-8abbe014ba71.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/alicankiraz0-port-crane-chess-four-models)
 
 ## What the author said
 

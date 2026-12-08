@@ -20,9 +20,9 @@ build a tiny gummy bear bartender. He shakes cocktails, sticks to the floor like
 
 ## Side-by-side output
 
-[![Fable 5.2 vs MiniMax M4: Gummy Bear Bartender — play on EvalCases](https://files.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender/x-image-b0d929ecb80d.jpg)](https://www.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender)
+[![Fable 5.2 vs MiniMax M4: Gummy Bear Bartender — watch on EvalCases](https://files.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender/x-image-b0d929ecb80d.jpg)](https://www.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender) · [Video file](https://files.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender/x-video-58346f3299d1.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-gummy-bear-bartender)
 
 ## What the author said
 

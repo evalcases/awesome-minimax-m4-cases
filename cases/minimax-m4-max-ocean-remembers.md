@@ -13,9 +13,9 @@
 
 ## Output
 
-[![MiniMax M4 Max 代码动画短片《Where the Ocean Remembers》 — play on EvalCases](https://files.evalcases.com/cases/minimax-m4-max-ocean-remembers/x-image-717036fb0f16.jpg)](https://www.evalcases.com/cases/minimax-m4-max-ocean-remembers)
+[![MiniMax M4 Max 代码动画短片《Where the Ocean Remembers》 — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-max-ocean-remembers/x-image-717036fb0f16.jpg)](https://www.evalcases.com/cases/minimax-m4-max-ocean-remembers)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-max-ocean-remembers) · [Video file](https://files.evalcases.com/cases/minimax-m4-max-ocean-remembers/x-video-122763adad10.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-max-ocean-remembers)
 
 **Note:** 作者写明使用 MiniMax M4 Max；模型库无独立 Max 档位，按基础模型 minimax-m4 收录。
 

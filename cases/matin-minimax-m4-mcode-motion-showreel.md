@@ -13,9 +13,9 @@ MatinSenPai used MiniMax M4 on Effort Medium to make a 15-second typography and 
 
 ## Output
 
-[![MiniMax M4 MCODE Motion Design Showreel — play on EvalCases](https://files.evalcases.com/cases/matin-minimax-m4-mcode-motion-showreel/x-image-8434481231ba.jpg)](https://www.evalcases.com/cases/matin-minimax-m4-mcode-motion-showreel)
+[![MiniMax M4 MCODE Motion Design Showreel — watch on EvalCases](https://files.evalcases.com/cases/matin-minimax-m4-mcode-motion-showreel/x-image-8434481231ba.jpg)](https://www.evalcases.com/cases/matin-minimax-m4-mcode-motion-showreel)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/matin-minimax-m4-mcode-motion-showreel) · [Video file](https://files.evalcases.com/cases/matin-minimax-m4-mcode-motion-showreel/x-video-c7e8bd2f6858.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/matin-minimax-m4-mcode-motion-showreel)
 
 **Note:** 作者写明在 Effort Medium 档位上生成。
 

@@ -19,9 +19,9 @@ Create a bold, dynamic 15-second motion graphics showreel that feels like the ul
 
 ## Output
 
-[![MiniMax M4 Motion Graphics Showreel — play on EvalCases](https://files.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel/x-image-2239c992f550.jpg)](https://www.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel)
+[![MiniMax M4 Motion Graphics Showreel — watch on EvalCases](https://files.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel/x-image-2239c992f550.jpg)](https://www.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel) · [Video file](https://files.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel/x-video-2d7d61b2b30c.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/klarkxy-minimax-m4-motion-graphics-showreel)
 
 **Run metrics:** total 4042.0s
 

@@ -19,9 +19,9 @@ rebuild GhostBuster`s Ecto-1 in LEGO.
 
 ## Side-by-side output
 
-[![Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1 — play on EvalCases](https://files.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego/x-image-616e12a57dee.jpg)](https://www.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego)
+[![Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1 — watch on EvalCases](https://files.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego/x-image-616e12a57dee.jpg)](https://www.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego) · [Video file](https://files.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego/x-video-535477354ca7.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego)
 
 ## What the author said
 

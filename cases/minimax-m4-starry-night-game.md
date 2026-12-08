@@ -20,7 +20,9 @@ MiniMax M4 用 Three.js 把梵高《星月夜》做成可玩的网页 3D 游戏�
 
 ## Output
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-starry-night-game) · [Video file](https://files.evalcases.com/cases/minimax-m4-starry-night-game/x-video-0dda0f89b165.mp4)
+[![Van Gogh Starry Night 3D Game — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-starry-night-game/cover-66e2e602aac2.jpg)](https://www.evalcases.com/cases/minimax-m4-starry-night-game)
+
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-starry-night-game)
 
 **Note:** 作者写明 MiniMax M4 + Three.js，且「优化三四轮」，因此不打 one-shot。可交互：唤醒种子、施法恢复星光、切换飞鸟与氛围。
 

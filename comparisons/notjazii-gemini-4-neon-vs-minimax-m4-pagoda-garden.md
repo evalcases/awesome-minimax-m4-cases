@@ -13,9 +13,9 @@ A side-by-side video compares Gemini 4 Neon on the left and MiniMax M4 on the ri
 
 ## Side-by-side output
 
-[![Gemini 4 Neon vs MiniMax M4 West Pagoda Garden — play on EvalCases](https://files.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden/x-image-a9b3218c7630.jpg)](https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden)
+[![Gemini 4 Neon vs MiniMax M4 West Pagoda Garden — watch on EvalCases](https://files.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden/x-image-a9b3218c7630.jpg)](https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden) · [Video file](https://files.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden/x-video-256521dfc2aa.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden)
 
 ## What the author said
 

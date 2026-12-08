@@ -59,7 +59,9 @@
 
 ## Output
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-hejiao-short) · [Video file](https://files.evalcases.com/cases/minimax-m4-hejiao-short/x-video-df99b54cab5d.mp4)
+[![MiniMax M4 实验短片《合焦》 — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-hejiao-short/cover-564e7ed2c4e5.jpg)](https://www.evalcases.com/cases/minimax-m4-hejiao-short)
+
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-hejiao-short)
 
 ---
 [Original post](https://x.com/PMbackttfuture/status/2128514068038484228) by @PMbackttfuture · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-hejiao-short)

@@ -13,9 +13,9 @@ CopperForgeAI posted a MiniMax M4 clip made from a direct prompt, dedicating the
 
 ## Output
 
-[![MiniMax M4 Short Film for Chinese Open-Source AI — play on EvalCases](https://files.evalcases.com/cases/copperforgeai-minimax-m4-open-source-film/x-image-fb32e29ac576.jpg)](https://www.evalcases.com/cases/copperforgeai-minimax-m4-open-source-film)
+[![MiniMax M4 Short Film for Chinese Open-Source AI — watch on EvalCases](https://files.evalcases.com/cases/copperforgeai-minimax-m4-open-source-film/x-image-fb32e29ac576.jpg)](https://www.evalcases.com/cases/copperforgeai-minimax-m4-open-source-film)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/copperforgeai-minimax-m4-open-source-film) · [Video file](https://files.evalcases.com/cases/copperforgeai-minimax-m4-open-source-film/x-video-ac45a1f83f66.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/copperforgeai-minimax-m4-open-source-film)
 
 ---
 [Original post](https://x.com/CopperForgeAI/status/2129202738437525820) by @CopperForgeAI · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/copperforgeai-minimax-m4-open-source-film)

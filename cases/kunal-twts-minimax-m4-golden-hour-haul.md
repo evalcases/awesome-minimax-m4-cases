@@ -100,9 +100,9 @@ restart.
 
 ## Output
 
-[![MiniMax M4 Golden Hour Haul Forest Delivery — play on EvalCases](https://files.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul/x-image-2ea3ee031d58.jpg)](https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul)
+[![MiniMax M4 Golden Hour Haul Forest Delivery — watch on EvalCases](https://files.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul/x-image-2ea3ee031d58.jpg)](https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul) · [Video file](https://files.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul/x-video-2affb754dc9e.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul)
 
 **Note:** 作者写在 5 小时时限内用了 4:08 完成。
 

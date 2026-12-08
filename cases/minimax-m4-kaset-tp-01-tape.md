@@ -46,9 +46,9 @@
 
 ## Output
 
-[![MiniMax M4 一次生成可交互 3D 磁带机 KASET TP-01 — play on EvalCases](https://files.evalcases.com/cases/minimax-m4-kaset-tp-01-tape/x-image-70a88fd5113c.jpg)](https://www.evalcases.com/cases/minimax-m4-kaset-tp-01-tape)
+[![MiniMax M4 一次生成可交互 3D 磁带机 KASET TP-01 — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-kaset-tp-01-tape/x-image-70a88fd5113c.jpg)](https://www.evalcases.com/cases/minimax-m4-kaset-tp-01-tape)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-kaset-tp-01-tape) · [Video file](https://files.evalcases.com/cases/minimax-m4-kaset-tp-01-tape/x-video-0cbf85d3b95d.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-kaset-tp-01-tape)
 
 ---
 [Original post](https://x.com/op7418/status/2128547768339996894) by @op7418 · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-kaset-tp-01-tape)

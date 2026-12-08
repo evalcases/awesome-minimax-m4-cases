@@ -13,7 +13,9 @@ The same peacock-on-a-bicycle test, shown top to bottom. MiniMax M4 is on top an
 
 ## Side-by-side output
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike) · [Video file](https://files.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike/x-video-59dc613502a9.mp4)
+[![Peacock on a Bicycle: MiniMax M4 vs Gemini 4 Neon — watch on EvalCases](../assets/minimax-m4-vs-gemini-4-neon-peacock-bike.jpg)](https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike)
+
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike)
 
 ## What the author said
 

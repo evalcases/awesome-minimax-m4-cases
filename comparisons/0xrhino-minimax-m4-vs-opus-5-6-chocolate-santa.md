@@ -13,9 +13,9 @@
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.6: Chocolate Santa — play on EvalCases](https://files.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa/x-image-3a24f8f1bf67.jpg)](https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa)
+[![MiniMax M4 vs Opus 5.6: Chocolate Santa — watch on EvalCases](https://files.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa/x-image-3a24f8f1bf67.jpg)](https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa) · [Video file](https://files.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa/x-video-51cfafbc2aab.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa)
 
 ## What the author said
 

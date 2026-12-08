@@ -40,9 +40,9 @@ Web Audio API 实时合成随时间轴交叉淡变的配乐与环境音（原始
 
 ## Output
 
-[![MiniMax M4: A Pelican Rides Through Five Thousand Years — play on EvalCases](https://files.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years/x-image-9e6f391bbccc.jpg)](https://www.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years)
+[![MiniMax M4: A Pelican Rides Through Five Thousand Years — watch on EvalCases](https://files.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years/x-image-9e6f391bbccc.jpg)](https://www.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years) · [Video file](https://files.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years/x-video-53fd3d269110.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years)
 
 ---
 [Original post](https://x.com/YxzRainy/status/2129476974938833012) by @YxzRainy · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years)

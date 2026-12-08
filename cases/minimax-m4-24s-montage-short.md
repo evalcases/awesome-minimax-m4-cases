@@ -19,7 +19,9 @@
 
 ## Output
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-24s-montage-short) · [Video file](https://files.evalcases.com/cases/minimax-m4-24s-montage-short/x-video-953b178c088b.mp4)
+[![24-Second Montage Short Film — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-24s-montage-short/cover-0cb8e3a905b6.jpg)](https://www.evalcases.com/cases/minimax-m4-24s-montage-short)
+
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-24s-montage-short)
 
 **Note:** 作者写明提前拿到 MiniMax M4 内测资格，并使用 M4 max 档位、512K 上下文。完整提示词未在帖中给出。
 

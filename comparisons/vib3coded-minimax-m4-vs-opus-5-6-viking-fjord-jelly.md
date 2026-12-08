@@ -111,9 +111,9 @@ Smooth 60 fps on a laptop GPU. A stable fixed-step simulation that resets itself
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.6: Viking Fjord Jelly — play on EvalCases](https://files.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly/x-image-bf8264648f00.jpg)](https://www.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly)
+[![MiniMax M4 vs Opus 5.6: Viking Fjord Jelly — watch on EvalCases](https://files.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly/x-image-bf8264648f00.jpg)](https://www.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly) · [Video file](https://files.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly/x-video-00144236420e.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly)
 
 ## What the author said
 

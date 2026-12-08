@@ -14,9 +14,9 @@ MiniMax M4, used with skills and Three.js, built an autumn market-square scene i
 
 ## Output
 
-[![Autumn Market Square in One Shot — play on EvalCases](https://files.evalcases.com/cases/minimax-m4-threejs-autumn-market-square/x-image-64d9ac1a2821.jpg)](https://www.evalcases.com/cases/minimax-m4-threejs-autumn-market-square)
+[![Autumn Market Square in One Shot — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-threejs-autumn-market-square/x-image-64d9ac1a2821.jpg)](https://www.evalcases.com/cases/minimax-m4-threejs-autumn-market-square)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-threejs-autumn-market-square) · [Video file](https://files.evalcases.com/cases/minimax-m4-threejs-autumn-market-square/x-video-0de5c0e11f9b.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-threejs-autumn-market-square)
 
 ---
 [Original post](https://x.com/Haleeeemahh/status/2128536188164190557) by @Haleeeemahh · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-threejs-autumn-market-square)

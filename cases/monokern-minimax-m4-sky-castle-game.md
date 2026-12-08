@@ -13,9 +13,9 @@ monokern gave MiniMax M4 one prompt at xhigh effort plus a castle photo and got 
 
 ## Output
 
-[![MiniMax M4 Little Prince Sky Castle Game — play on EvalCases](https://files.evalcases.com/cases/monokern-minimax-m4-sky-castle-game/x-image-5342295ca1af.jpg)](https://www.evalcases.com/cases/monokern-minimax-m4-sky-castle-game)
+[![MiniMax M4 Little Prince Sky Castle Game — watch on EvalCases](https://files.evalcases.com/cases/monokern-minimax-m4-sky-castle-game/x-image-5342295ca1af.jpg)](https://www.evalcases.com/cases/monokern-minimax-m4-sky-castle-game)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/monokern-minimax-m4-sky-castle-game) · [Video file](https://files.evalcases.com/cases/monokern-minimax-m4-sky-castle-game/x-video-b752c399a8a0.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/monokern-minimax-m4-sky-castle-game)
 
 ---
 [Original post](https://x.com/monokern/status/2129524749059461550) by @monokern · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/monokern-minimax-m4-sky-castle-game)

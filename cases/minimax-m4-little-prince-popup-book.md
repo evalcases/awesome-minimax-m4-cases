@@ -19,7 +19,9 @@ MiniMax M4 早期访问下做出可在浏览器里翻页、拉页签的《小王
 
 ## Output
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book) · [Video file](https://files.evalcases.com/cases/minimax-m4-little-prince-popup-book/x-video-4c02ea62a5d3.mp4)
+[![The Little Prince Interactive Pop-up Book — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-little-prince-popup-book/cover-2d7934c7af62.jpg)](https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book)
+
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book)
 
 **Note:** 作者写明 early access to MiniMax M4。有纸艺切刻、翻页、隐藏星星和拉页签交互。提示词未提供。
 

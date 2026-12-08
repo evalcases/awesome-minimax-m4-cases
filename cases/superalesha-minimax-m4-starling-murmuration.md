@@ -20,9 +20,9 @@ make an anime style starling murmuration over a lake in pure WebGL2 no libraries
 
 ## Output
 
-[![MiniMax M4 Anime-Style Starling Murmuration — play on EvalCases](https://files.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration/x-image-127bcfbaa921.jpg)](https://www.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration)
+[![MiniMax M4 Anime-Style Starling Murmuration — watch on EvalCases](https://files.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration/x-image-127bcfbaa921.jpg)](https://www.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration) · [Video file](https://files.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration/x-video-300cdb8bdb2e.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration)
 
 **Note:** Author used Claude Code CLI with max reasoning. Clickable falcon dive and sunset-to-night transition described in the original post.
 

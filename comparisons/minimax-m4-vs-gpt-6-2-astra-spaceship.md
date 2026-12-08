@@ -13,9 +13,9 @@
 
 ## Side-by-side output
 
-[![MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships — play on EvalCases](https://files.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship/x-image-0f95b8f2153d.jpg)](https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship)
+[![MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship/x-image-0f95b8f2153d.jpg)](https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship) · [Video file](https://files.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship/x-video-449eacb1c9af.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship)
 
 ## What the author said
 

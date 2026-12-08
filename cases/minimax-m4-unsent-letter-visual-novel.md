@@ -19,7 +19,9 @@
 
 ## Output
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel) · [Video file](https://files.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel/x-video-38bbe76e7689.mp4)
+[![MiniMax M4 互动视觉小说 The Unsent Letter — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel/cover-074b79623ec1.jpg)](https://www.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel)
+
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel)
 
 ---
 [Original post](https://x.com/codedailyML/status/2128515774075789521) by @codedailyML · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel)
