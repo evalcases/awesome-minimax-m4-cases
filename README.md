@@ -1,4 +1,4 @@
-# Awesome MiniMax M4 cases
+# Awesome MiniMax M4 cases: examples & prompts
 
 > “Scaling Intelligence Under Compute Constraints” — [MiniMax](https://x.com/MiniMax_AI/status/2128508504067436763)
 
@@ -8,7 +8,7 @@ The best real-world MiniMax M4 outputs people posted, picked by [VibeBench](http
 **Released:** 2026-12-03  
 **On VibeBench:** https://www.evalcases.com/models/minimax-m4
 
-## Cases (20)
+## Cases (21)
 
 <table>
 <tr>
@@ -37,8 +37,11 @@ The best real-world MiniMax M4 outputs people posted, picked by [VibeBench](http
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-self-intro"><img src="assets/thumbs/ayi-ainotes-minimax-m4-self-intro.jpg" width="200" alt="MiniMax M4 48-Second Self-Introduction"></a><br><a href="cases/ayi-ainotes-minimax-m4-self-intro.md">MiniMax M4 48-Second Self-Introduction</a> · 👍 69</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iam-elias1-minimax-m4-hubble-telescope"><img src="assets/thumbs/iam-elias1-minimax-m4-hubble-telescope.jpg" width="200" alt="MiniMax M4 Interactive Hubble Space Telescope"></a><br><a href="cases/iam-elias1-minimax-m4-hubble-telescope.md">MiniMax M4 Interactive Hubble Space Telescope</a> · 👍 109</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/explorax-minimax-m4-monsoon-rally"><img src="assets/thumbs/explorax-minimax-m4-monsoon-rally.jpg" width="200" alt="MiniMax M4 用纯 JavaScript 做出 2.6 公里砂石拉力赛"></a><br><a href="cases/explorax-minimax-m4-monsoon-rally.md">MiniMax M4 用纯 JavaScript 做出 2.6 公里砂石拉力赛</a> · 👍 107</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul"><img src="assets/thumbs/kunal-twts-minimax-m4-golden-hour-haul.jpg" width="200" alt="MiniMax M4 Golden Hour Haul Forest Delivery"></a><br><a href="cases/kunal-twts-minimax-m4-golden-hour-haul.md">MiniMax M4 Golden Hour Haul Forest Delivery</a> · 👍 84</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-hejiao-short"><img src="assets/thumbs/minimax-m4-hejiao-short.jpg" width="200" alt="MiniMax M4 实验短片《合焦》"></a><br><a href="cases/minimax-m4-hejiao-short.md">MiniMax M4 实验短片《合焦》</a> · 👍 18</td>
 </tr>
 </table>
