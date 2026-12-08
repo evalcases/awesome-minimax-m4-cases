@@ -19,7 +19,7 @@ MiniMax M4 早期访问下做出可在浏览器里翻页、拉页签的《小王
 
 ## Output
 
-[![The Little Prince Interactive Pop-up Book — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-little-prince-popup-book/cover-2d7934c7af62.jpg)](https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book)
+[![The Little Prince Interactive Pop-up Book — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-little-prince-popup-book/poster-15a8e2888298.jpg)](https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minimax-m4-little-prince-popup-book)
 

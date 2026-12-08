@@ -19,7 +19,7 @@
 
 ## Output
 
-[![24-Second Montage Short Film — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-24s-montage-short/cover-0cb8e3a905b6.jpg)](https://www.evalcases.com/cases/minimax-m4-24s-montage-short)
+[![24-Second Montage Short Film — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-24s-montage-short/poster-b2e4b2236699.jpg)](https://www.evalcases.com/cases/minimax-m4-24s-montage-short)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minimax-m4-24s-montage-short)
 

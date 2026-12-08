@@ -19,7 +19,7 @@
 
 ## Output
 
-[![MiniMax M4 互动视觉小说 The Unsent Letter — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel/cover-074b79623ec1.jpg)](https://www.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel)
+[![MiniMax M4 互动视觉小说 The Unsent Letter — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel/poster-59aa0d938762.jpg)](https://www.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minimax-m4-unsent-letter-visual-novel)
 

@@ -20,7 +20,7 @@ MiniMax M4 用 Three.js 把梵高《星月夜》做成可玩的网页 3D 游戏�
 
 ## Output
 
-[![Van Gogh Starry Night 3D Game — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-starry-night-game/cover-66e2e602aac2.jpg)](https://www.evalcases.com/cases/minimax-m4-starry-night-game)
+[![Van Gogh Starry Night 3D Game — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-starry-night-game/poster-9dfbe16de0aa.jpg)](https://www.evalcases.com/cases/minimax-m4-starry-night-game)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minimax-m4-starry-night-game)
 

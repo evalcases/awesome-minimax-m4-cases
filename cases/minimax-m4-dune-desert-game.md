@@ -19,7 +19,7 @@ MiniMax M4 做出可在浏览器里奔跑、上船并飞向沙虫的沙漠场景
 
 ## Output
 
-[![Dune-Style Desert You Can Walk Into — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-dune-desert-game/cover-79494eaa3baa.jpg)](https://www.evalcases.com/cases/minimax-m4-dune-desert-game)
+[![Dune-Style Desert You Can Walk Into — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-dune-desert-game/poster-ccd2e1784713.jpg)](https://www.evalcases.com/cases/minimax-m4-dune-desert-game)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minimax-m4-dune-desert-game)
 

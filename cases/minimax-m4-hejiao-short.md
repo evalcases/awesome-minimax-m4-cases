@@ -59,7 +59,7 @@
 
 ## Output
 
-[![MiniMax M4 实验短片《合焦》 — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-hejiao-short/cover-564e7ed2c4e5.jpg)](https://www.evalcases.com/cases/minimax-m4-hejiao-short)
+[![MiniMax M4 实验短片《合焦》 — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-hejiao-short/poster-5cd2f2c65efb.jpg)](https://www.evalcases.com/cases/minimax-m4-hejiao-short)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minimax-m4-hejiao-short)
 
