@@ -1,0 +1,23 @@
+# MiniMax M4: One Character, One Arc, Five Thousand Years
+
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-china-five-thousand-years
+
+AYi_AInotes says MiniMax M4 made a 24-second film, 《一个中字，一条弧线》, using the skeleton of a Claude Opus 5.5 promo as a template, without manual cuts.
+
+| | |
+|---|---|
+| Model | [MiniMax M4](../README.md) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Author | [@AYi_AInotes](https://x.com/AYi_AInotes) |
+| Original post | 6.8k views · 34 likes · 5 reposts · 16 bookmarks · 8 replies (as of 2026-12-09) |
+
+## Output
+
+[![MiniMax M4: One Character, One Arc, Five Thousand Years — watch on VibeBench](https://files.evalcases.com/cases/ayi-ainotes-minimax-m4-china-five-thousand-years/x-image-4973a0f976c4.jpg)](https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-china-five-thousand-years)
+
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-china-five-thousand-years)
+
+---
+[Original post](https://x.com/AYi_AInotes/status/2130185382696477099) by @AYi_AInotes · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-china-five-thousand-years)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._

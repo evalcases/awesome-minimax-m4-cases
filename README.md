@@ -10,7 +10,7 @@ The best real-world MiniMax M4 outputs people posted, picked by [VibeBench](http
 **Released:** 2026-12-03  
 **On VibeBench:** https://www.evalcases.com/models/minimax-m4
 
-## Cases (50)
+## Cases (51)
 
 <table>
 <tr>
@@ -63,29 +63,30 @@ The best real-world MiniMax M4 outputs people posted, picked by [VibeBench](http
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/whoisnilo-minimax-m4-tiny-autumn-island"><img src="assets/thumbs/whoisnilo-minimax-m4-tiny-autumn-island.jpg" width="200" alt="MiniMax M4 Tiny Autumn Island"></a><br><a href="cases/whoisnilo-minimax-m4-tiny-autumn-island.md">MiniMax M4 Tiny Autumn Island</a> · 👍 38</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-china-five-thousand-years"><img src="assets/thumbs/ayi-ainotes-minimax-m4-china-five-thousand-years.jpg" width="200" alt="MiniMax M4: One Character, One Arc, Five Thousand Years"></a><br><a href="cases/ayi-ainotes-minimax-m4-china-five-thousand-years.md">MiniMax M4: One Character, One Arc, Five Thousand Years</a> · 👍 34</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/senn-minimax-m4-fjord-night-flight"><img src="assets/thumbs/senn-minimax-m4-fjord-night-flight.jpg" width="200" alt="MiniMax M4 Night Flight Through the Fjords"></a><br><a href="cases/senn-minimax-m4-fjord-night-flight.md">MiniMax M4 Night Flight Through the Fjords</a> · 👍 37</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/senn-minimax-m4-santorini-daylight"><img src="assets/thumbs/senn-minimax-m4-santorini-daylight.jpg" width="200" alt="MiniMax M4 A Day in Santorini"></a><br><a href="cases/senn-minimax-m4-santorini-daylight.md">MiniMax M4 A Day in Santorini</a> · 👍 39</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aijoey-minimax-m4-drone-swarm-film"><img src="assets/thumbs/aijoey-minimax-m4-drone-swarm-film.jpg" width="200" alt="MiniMax M4 Drone Swarm Short Film"></a><br><a href="cases/aijoey-minimax-m4-drone-swarm-film.md">MiniMax M4 Drone Swarm Short Film</a> · 👍 46</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aijoey-minimax-m4-drone-swarm-film"><img src="assets/thumbs/aijoey-minimax-m4-drone-swarm-film.jpg" width="200" alt="MiniMax M4 Drone Swarm Short Film"></a><br><a href="cases/aijoey-minimax-m4-drone-swarm-film.md">MiniMax M4 Drone Swarm Short Film</a> · 👍 46</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-paper-city-popup-book"><img src="assets/thumbs/minimax-m4-paper-city-popup-book.jpg" width="200" alt="Pop-up Book of a Tiny Paper City"></a><br><a href="cases/minimax-m4-paper-city-popup-book.md">Pop-up Book of a Tiny Paper City</a> · 👍 35</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/senn-minimax-m4-mount-fuji-eight-moments"><img src="assets/thumbs/senn-minimax-m4-mount-fuji-eight-moments.jpg" width="200" alt="Mount Fuji in Eight Moments of Light"></a><br><a href="cases/senn-minimax-m4-mount-fuji-eight-moments.md">Mount Fuji in Eight Moments of Light</a> · 👍 33</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/maren-arc-minimax-m4-notre-dame-street"><img src="assets/thumbs/maren-arc-minimax-m4-notre-dame-street.jpg" width="200" alt="MiniMax M4 Rue du Cloître-Notre-Dame"></a><br><a href="cases/maren-arc-minimax-m4-notre-dame-street.md">MiniMax M4 Rue du Cloître-Notre-Dame</a> · 👍 33</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/whoisnilo-minimax-m4-acropolis-athens"><img src="assets/thumbs/whoisnilo-minimax-m4-acropolis-athens.jpg" width="200" alt="MiniMax M4 Acropolis of Athens"></a><br><a href="cases/whoisnilo-minimax-m4-acropolis-athens.md">MiniMax M4 Acropolis of Athens</a> · 👍 33</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/whoisnilo-minimax-m4-acropolis-athens"><img src="assets/thumbs/whoisnilo-minimax-m4-acropolis-athens.jpg" width="200" alt="MiniMax M4 Acropolis of Athens"></a><br><a href="cases/whoisnilo-minimax-m4-acropolis-athens.md">MiniMax M4 Acropolis of Athens</a> · 👍 33</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/maren-minimax-m4-lantern-night-market"><img src="assets/thumbs/maren-minimax-m4-lantern-night-market.jpg" width="200" alt="MiniMax M4 Lantern-Lit Night Market"></a><br><a href="cases/maren-minimax-m4-lantern-night-market.md">MiniMax M4 Lantern-Lit Night Market</a> · 👍 34</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/senn-minimax-m4-atlantis-myth"><img src="assets/thumbs/senn-minimax-m4-atlantis-myth.jpg" width="200" alt="MiniMax M4 Five Scenes of Atlantis"></a><br><a href="cases/senn-minimax-m4-atlantis-myth.md">MiniMax M4 Five Scenes of Atlantis</a> · 👍 23</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-coral-reef-miniature"><img src="assets/thumbs/minimax-m4-coral-reef-miniature.jpg" width="200" alt="A Coral Reef You Can Zoom Into"></a><br><a href="cases/minimax-m4-coral-reef-miniature.md">A Coral Reef You Can Zoom Into</a> · 👍 28</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-hejiao-short"><img src="assets/thumbs/minimax-m4-hejiao-short.jpg" width="200" alt="MiniMax M4 实验短片《合焦》"></a><br><a href="cases/minimax-m4-hejiao-short.md">MiniMax M4 实验短片《合焦》</a> · 👍 19</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-hejiao-short"><img src="assets/thumbs/minimax-m4-hejiao-short.jpg" width="200" alt="MiniMax M4 实验短片《合焦》"></a><br><a href="cases/minimax-m4-hejiao-short.md">MiniMax M4 实验短片《合焦》</a> · 👍 19</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-gemini-4-neon-motion-reel"><img src="assets/thumbs/minimax-m4-gemini-4-neon-motion-reel.jpg" width="200" alt="MiniMax M4 与 Gemini 4 Neon 各自生成的 15 秒动效作品集"></a><br><a href="cases/minimax-m4-gemini-4-neon-motion-reel.md">MiniMax M4 与 Gemini 4 Neon 各自生成的 15 秒动效作品集</a> · 👍 18</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-pelican-styles"><img src="assets/thumbs/ayi-ainotes-minimax-m4-pelican-styles.jpg" width="200" alt="MiniMax M4: 17-Style Interactive Pelican-on-a-Bicycle Page"></a><br><a href="cases/ayi-ainotes-minimax-m4-pelican-styles.md">MiniMax M4: 17-Style Interactive Pelican-on-a-Bicycle Page</a> · 👍 27</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-bicycle-rides-pelican-game"><img src="assets/thumbs/minimax-m4-bicycle-rides-pelican-game.jpg" width="200" alt="A Game Where the Bicycle Rides the Pelican"></a><br><a href="cases/minimax-m4-bicycle-rides-pelican-game.md">A Game Where the Bicycle Rides the Pelican</a> · 👍 29</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nft-chen-minimax-m4-west-lake-paper"><img src="assets/thumbs/nft-chen-minimax-m4-west-lake-paper.jpg" width="200" alt="MiniMax M4 Paper-Art Hangzhou West Lake"></a><br><a href="cases/nft-chen-minimax-m4-west-lake-paper.md">MiniMax M4 Paper-Art Hangzhou West Lake</a> · 👍 29</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nft-chen-minimax-m4-west-lake-paper"><img src="assets/thumbs/nft-chen-minimax-m4-west-lake-paper.jpg" width="200" alt="MiniMax M4 Paper-Art Hangzhou West Lake"></a><br><a href="cases/nft-chen-minimax-m4-west-lake-paper.md">MiniMax M4 Paper-Art Hangzhou West Lake</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-cyberpunk-neon-racer"><img src="assets/thumbs/minimax-m4-cyberpunk-neon-racer.jpg" width="200" alt="MiniMax M4 写出赛博雨夜 3D 霓虹赛车"></a><br><a href="cases/minimax-m4-cyberpunk-neon-racer.md">MiniMax M4 写出赛博雨夜 3D 霓虹赛车</a> · 👍 17</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xagentera-minimax-m4-sagrada-familia-morning"><img src="assets/thumbs/0xagentera-minimax-m4-sagrada-familia-morning.jpg" width="200" alt="MiniMax M4 Morning Light in the Sagrada Família"></a><br><a href="cases/0xagentera-minimax-m4-sagrada-familia-morning.md">MiniMax M4 Morning Light in the Sagrada Família</a> · 👍 7</td>
 </tr>
