@@ -10,7 +10,7 @@ The best real-world MiniMax M4 outputs people posted, picked by [EvalCases](http
 **Released:** 2026-12-03  
 **On EvalCases:** https://www.evalcases.com/models/minimax-m4
 
-## Cases (27)
+## Cases (51)
 
 <table>
 <tr>
@@ -52,11 +52,47 @@ The best real-world MiniMax M4 outputs people posted, picked by [EvalCases](http
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-pigeon-flight"><img src="assets/thumbs/minimax-m4-pigeon-flight.jpg" width="200" alt="MiniMax M4 鸽子起飞动画"></a><br><a href="cases/minimax-m4-pigeon-flight.md">MiniMax M4 鸽子起飞动画</a> · 👍 82</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul"><img src="assets/thumbs/kunal-twts-minimax-m4-golden-hour-haul.jpg" width="200" alt="MiniMax M4 Golden Hour Haul Forest Delivery"></a><br><a href="cases/kunal-twts-minimax-m4-golden-hour-haul.md">MiniMax M4 Golden Hour Haul Forest Delivery</a> · 👍 84</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-spine-short-film"><img src="assets/thumbs/minimax-m4-spine-short-film.jpg" width="200" alt="MiniMax M4 独立完成 24 秒短片《脊》"></a><br><a href="cases/minimax-m4-spine-short-film.md">MiniMax M4 独立完成 24 秒短片《脊》</a> · 👍 47</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kaiven-minimax-m4-cybertruck-teardown"><img src="assets/thumbs/kaiven-minimax-m4-cybertruck-teardown.jpg" width="200" alt="A Cybertruck Taken Apart Into 16 Systems"></a><br><a href="cases/kaiven-minimax-m4-cybertruck-teardown.md">A Cybertruck Taken Apart Into 16 Systems</a> · 👍 34</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jamesmalsawm-minimax-m4-cloud-airship"><img src="assets/thumbs/jamesmalsawm-minimax-m4-cloud-airship.jpg" width="200" alt="MiniMax M4: An Ornate Airship Above the Clouds"></a><br><a href="cases/jamesmalsawm-minimax-m4-cloud-airship.md">MiniMax M4: An Ornate Airship Above the Clouds</a> · 👍 67</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nft-chen-minimax-m4-eight-artistic-pelican"><img src="assets/thumbs/nft-chen-minimax-m4-eight-artistic-pelican.jpg" width="200" alt="MiniMax M4 百变鹈鹕：一只车轮穿越八个艺术世界"></a><br><a href="cases/nft-chen-minimax-m4-eight-artistic-pelican.md">MiniMax M4 百变鹈鹕：一只车轮穿越八个艺术世界</a> · 👍 52</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-taj-mahal-eight-moments"><img src="assets/thumbs/minimax-m4-taj-mahal-eight-moments.jpg" width="200" alt="Taj Mahal in Eight Moments of Light"></a><br><a href="cases/minimax-m4-taj-mahal-eight-moments.md">Taj Mahal in Eight Moments of Light</a> · 👍 47</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xbquan-minimax-m4-ink-wash-landscape"><img src="assets/thumbs/xbquan-minimax-m4-ink-wash-landscape.jpg" width="200" alt="MiniMax M4: An Ink-Wash Landscape in Code"></a><br><a href="cases/xbquan-minimax-m4-ink-wash-landscape.md">MiniMax M4: An Ink-Wash Landscape in Code</a> · 👍 60</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/whoisnilo-minimax-m4-tiny-autumn-island"><img src="assets/thumbs/whoisnilo-minimax-m4-tiny-autumn-island.jpg" width="200" alt="MiniMax M4 Tiny Autumn Island"></a><br><a href="cases/whoisnilo-minimax-m4-tiny-autumn-island.md">MiniMax M4 Tiny Autumn Island</a> · 👍 38</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-china-five-thousand-years"><img src="assets/thumbs/ayi-ainotes-minimax-m4-china-five-thousand-years.jpg" width="200" alt="MiniMax M4: One Character, One Arc, Five Thousand Years"></a><br><a href="cases/ayi-ainotes-minimax-m4-china-five-thousand-years.md">MiniMax M4: One Character, One Arc, Five Thousand Years</a> · 👍 34</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/senn-minimax-m4-fjord-night-flight"><img src="assets/thumbs/senn-minimax-m4-fjord-night-flight.jpg" width="200" alt="MiniMax M4 Night Flight Through the Fjords"></a><br><a href="cases/senn-minimax-m4-fjord-night-flight.md">MiniMax M4 Night Flight Through the Fjords</a> · 👍 37</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/senn-minimax-m4-santorini-daylight"><img src="assets/thumbs/senn-minimax-m4-santorini-daylight.jpg" width="200" alt="MiniMax M4 A Day in Santorini"></a><br><a href="cases/senn-minimax-m4-santorini-daylight.md">MiniMax M4 A Day in Santorini</a> · 👍 39</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aijoey-minimax-m4-drone-swarm-film"><img src="assets/thumbs/aijoey-minimax-m4-drone-swarm-film.jpg" width="200" alt="MiniMax M4 Drone Swarm Short Film"></a><br><a href="cases/aijoey-minimax-m4-drone-swarm-film.md">MiniMax M4 Drone Swarm Short Film</a> · 👍 46</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-paper-city-popup-book"><img src="assets/thumbs/minimax-m4-paper-city-popup-book.jpg" width="200" alt="Pop-up Book of a Tiny Paper City"></a><br><a href="cases/minimax-m4-paper-city-popup-book.md">Pop-up Book of a Tiny Paper City</a> · 👍 35</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/senn-minimax-m4-mount-fuji-eight-moments"><img src="assets/thumbs/senn-minimax-m4-mount-fuji-eight-moments.jpg" width="200" alt="Mount Fuji in Eight Moments of Light"></a><br><a href="cases/senn-minimax-m4-mount-fuji-eight-moments.md">Mount Fuji in Eight Moments of Light</a> · 👍 33</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/maren-arc-minimax-m4-notre-dame-street"><img src="assets/thumbs/maren-arc-minimax-m4-notre-dame-street.jpg" width="200" alt="MiniMax M4 Rue du Cloître-Notre-Dame"></a><br><a href="cases/maren-arc-minimax-m4-notre-dame-street.md">MiniMax M4 Rue du Cloître-Notre-Dame</a> · 👍 33</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/whoisnilo-minimax-m4-acropolis-athens"><img src="assets/thumbs/whoisnilo-minimax-m4-acropolis-athens.jpg" width="200" alt="MiniMax M4 Acropolis of Athens"></a><br><a href="cases/whoisnilo-minimax-m4-acropolis-athens.md">MiniMax M4 Acropolis of Athens</a> · 👍 33</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/maren-minimax-m4-lantern-night-market"><img src="assets/thumbs/maren-minimax-m4-lantern-night-market.jpg" width="200" alt="MiniMax M4 Lantern-Lit Night Market"></a><br><a href="cases/maren-minimax-m4-lantern-night-market.md">MiniMax M4 Lantern-Lit Night Market</a> · 👍 34</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/senn-minimax-m4-atlantis-myth"><img src="assets/thumbs/senn-minimax-m4-atlantis-myth.jpg" width="200" alt="MiniMax M4 Five Scenes of Atlantis"></a><br><a href="cases/senn-minimax-m4-atlantis-myth.md">MiniMax M4 Five Scenes of Atlantis</a> · 👍 23</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-coral-reef-miniature"><img src="assets/thumbs/minimax-m4-coral-reef-miniature.jpg" width="200" alt="A Coral Reef You Can Zoom Into"></a><br><a href="cases/minimax-m4-coral-reef-miniature.md">A Coral Reef You Can Zoom Into</a> · 👍 28</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-hejiao-short"><img src="assets/thumbs/minimax-m4-hejiao-short.jpg" width="200" alt="MiniMax M4 实验短片《合焦》"></a><br><a href="cases/minimax-m4-hejiao-short.md">MiniMax M4 实验短片《合焦》</a> · 👍 19</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-gemini-4-neon-motion-reel"><img src="assets/thumbs/minimax-m4-gemini-4-neon-motion-reel.jpg" width="200" alt="MiniMax M4 与 Gemini 4 Neon 各自生成的 15 秒动效作品集"></a><br><a href="cases/minimax-m4-gemini-4-neon-motion-reel.md">MiniMax M4 与 Gemini 4 Neon 各自生成的 15 秒动效作品集</a> · 👍 18</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-pelican-styles"><img src="assets/thumbs/ayi-ainotes-minimax-m4-pelican-styles.jpg" width="200" alt="MiniMax M4: 17-Style Interactive Pelican-on-a-Bicycle Page"></a><br><a href="cases/ayi-ainotes-minimax-m4-pelican-styles.md">MiniMax M4: 17-Style Interactive Pelican-on-a-Bicycle Page</a> · 👍 27</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-bicycle-rides-pelican-game"><img src="assets/thumbs/minimax-m4-bicycle-rides-pelican-game.jpg" width="200" alt="A Game Where the Bicycle Rides the Pelican"></a><br><a href="cases/minimax-m4-bicycle-rides-pelican-game.md">A Game Where the Bicycle Rides the Pelican</a> · 👍 29</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nft-chen-minimax-m4-west-lake-paper"><img src="assets/thumbs/nft-chen-minimax-m4-west-lake-paper.jpg" width="200" alt="MiniMax M4 Paper-Art Hangzhou West Lake"></a><br><a href="cases/nft-chen-minimax-m4-west-lake-paper.md">MiniMax M4 Paper-Art Hangzhou West Lake</a> · 👍 29</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-cyberpunk-neon-racer"><img src="assets/thumbs/minimax-m4-cyberpunk-neon-racer.jpg" width="200" alt="MiniMax M4 写出赛博雨夜 3D 霓虹赛车"></a><br><a href="cases/minimax-m4-cyberpunk-neon-racer.md">MiniMax M4 写出赛博雨夜 3D 霓虹赛车</a> · 👍 17</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xagentera-minimax-m4-sagrada-familia-morning"><img src="assets/thumbs/0xagentera-minimax-m4-sagrada-familia-morning.jpg" width="200" alt="MiniMax M4 Morning Light in the Sagrada Família"></a><br><a href="cases/0xagentera-minimax-m4-sagrada-familia-morning.md">MiniMax M4 Morning Light in the Sagrada Família</a> · 👍 7</td>
 </tr>
 </table>
 
-## Comparisons (18)
+## Comparisons (26)
 
 MiniMax M4 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -86,8 +122,20 @@ MiniMax M4 side by side with other models. Each comparison also appears in the o
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-cmp-2128519524618244489"><img src="assets/thumbs/gapscan-cmp-2128519524618244489.jpg" width="200" alt="MiniMax M4 vs Qwen 4: MiniMax-M4 absolutely mogged Qwen4-max !!"></a><br><a href="comparisons/gapscan-cmp-2128519524618244489.md">MiniMax M4 vs Qwen 4: MiniMax-M4 absolutely mogged Qwen4-max !!</a> · 👍 92</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tetriss112-fable-5-2-vs-minimax-m4-mushroom-mailman"><img src="assets/thumbs/tetriss112-fable-5-2-vs-minimax-m4-mushroom-mailman.jpg" width="200" alt="Fable 5.2 vs MiniMax M4: Mushroom Mailman Pip"></a><br><a href="comparisons/tetriss112-fable-5-2-vs-minimax-m4-mushroom-mailman.md">Fable 5.2 vs MiniMax M4: Mushroom Mailman Pip</a> · 👍 55</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gapscan-cmp-2129682301345034675"><img src="assets/thumbs/gapscan-cmp-2129682301345034675.jpg" width="200" alt="MiniMax M4 vs Fable 5.2 vs GPT-6.2 Sol: MiniMax M4 vs Grok 4.7 vs GPT-6.2 Sol vs Fable 5.2"></a><br><a href="comparisons/gapscan-cmp-2129682301345034675.md">MiniMax M4 vs Fable 5.2 vs GPT-6.2 Sol: MiniMax M4 vs Grok 4.7 vs GPT-6.2 Sol vs Fable 5.2</a> · 👍 52</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bhavani-00007-minimax-m4-vs-kimi-k3-1-pro-eiffel"><img src="assets/thumbs/bhavani-00007-minimax-m4-vs-kimi-k3-1-pro-eiffel.jpg" width="200" alt="MiniMax M4 vs Kimi K3.1 Pro: Eiffel Tower Three.js"></a><br><a href="comparisons/bhavani-00007-minimax-m4-vs-kimi-k3-1-pro-eiffel.md">MiniMax M4 vs Kimi K3.1 Pro: Eiffel Tower Three.js</a> · 👍 67</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-qwen4-max-floating-islands"><img src="assets/thumbs/minimax-m4-vs-qwen4-max-floating-islands.jpg" width="200" alt="Floating Islands: MiniMax M4 vs Qwen 4 Max"></a><br><a href="comparisons/minimax-m4-vs-qwen4-max-floating-islands.md">Floating Islands: MiniMax M4 vs Qwen 4 Max</a> · 👍 54</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship"><img src="assets/thumbs/minimax-m4-vs-gpt-6-2-astra-spaceship.jpg" width="200" alt="MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships"></a><br><a href="comparisons/minimax-m4-vs-gpt-6-2-astra-spaceship.md">MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships</a> · 👍 32</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-stickman-fight"><img src="assets/thumbs/minimax-m4-vs-gemini-4-neon-stickman-fight.jpg" width="200" alt="Stickman Fight: MiniMax M4 vs Gemini 4 Neon"></a><br><a href="comparisons/minimax-m4-vs-gemini-4-neon-stickman-fight.md">Stickman Fight: MiniMax M4 vs Gemini 4 Neon</a> · 👍 42</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-sol-3d-pvz"><img src="assets/thumbs/minimax-m4-vs-gpt-6-2-sol-3d-pvz.jpg" width="200" alt="3D Plants vs. Zombies: MiniMax M4 vs GPT-6.2 Sol"></a><br><a href="comparisons/minimax-m4-vs-gpt-6-2-sol-3d-pvz.md">3D Plants vs. Zombies: MiniMax M4 vs GPT-6.2 Sol</a> · 👍 35</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/askklaus-minimax-m4-vs-opus-5-5-nfs-game"><img src="assets/thumbs/askklaus-minimax-m4-vs-opus-5-5-nfs-game.jpg" width="200" alt="MiniMax M4 vs Opus 5.5: Need for Speed-Inspired Game"></a><br><a href="comparisons/askklaus-minimax-m4-vs-opus-5-5-nfs-game.md">MiniMax M4 vs Opus 5.5: Need for Speed-Inspired Game</a> · 👍 25</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video"><img src="assets/thumbs/one2x-m4-vs-opus-5-5-code-video.jpg" width="200" alt="MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos"></a><br><a href="comparisons/one2x-m4-vs-opus-5-5-code-video.md">MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos</a> · 👍 22</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/geekcatx-m4-neon-astra-schwarzschild-black-hole"><img src="assets/thumbs/geekcatx-m4-neon-astra-schwarzschild-black-hole.jpg" width="200" alt="MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole"></a><br><a href="comparisons/geekcatx-m4-neon-astra-schwarzschild-black-hole.md">MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole</a> · 👍 14</td>
 </tr>
 </table>
 
