@@ -1,6 +1,6 @@
 # MiniMax M4 一次生成可交互 3D 磁带机 KASET TP-01
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/minimax-m4-kaset-tp-01-tape
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/minimax-m4-kaset-tp-01-tape
 
 作者用 MiniMax M4 一次生成纯 HTML 单文件，做出可交互的 3D 便携磁带机，不依赖外部图片、字体或模型。
 
@@ -46,11 +46,11 @@
 
 ## Output
 
-[![MiniMax M4 一次生成可交互 3D 磁带机 KASET TP-01 — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-kaset-tp-01-tape/x-image-70a88fd5113c.jpg)](https://www.evalcases.com/cases/minimax-m4-kaset-tp-01-tape)
+[![MiniMax M4 一次生成可交互 3D 磁带机 KASET TP-01 — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-kaset-tp-01-tape/x-image-70a88fd5113c.jpg)](https://www.evalcases.com/cases/minimax-m4-kaset-tp-01-tape)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minimax-m4-kaset-tp-01-tape)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-kaset-tp-01-tape)
 
 ---
-[Original post](https://x.com/op7418/status/2128547768339996894) by @op7418 · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-kaset-tp-01-tape)
+[Original post](https://x.com/op7418/status/2128547768339996894) by @op7418 · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-kaset-tp-01-tape)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._

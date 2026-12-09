@@ -1,6 +1,6 @@
 # MiniMax M4 Anime-Style Starling Murmuration
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration
 
 superalesha (@superalesha) asked MiniMax M4 in Claude Code CLI to make an anime-style starling murmuration over a lake in pure WebGL2, with a clickable diving falcon and a day-to-night transition.
 
@@ -20,13 +20,13 @@ make an anime style starling murmuration over a lake in pure WebGL2 no libraries
 
 ## Output
 
-[![MiniMax M4 Anime-Style Starling Murmuration — watch on VibeBench](https://files.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration/x-image-127bcfbaa921.jpg)](https://www.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration)
+[![MiniMax M4 Anime-Style Starling Murmuration — watch on EvalCases](https://files.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration/x-image-127bcfbaa921.jpg)](https://www.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration)
 
 **Note:** Author used Claude Code CLI with max reasoning. Clickable falcon dive and sunset-to-night transition described in the original post.
 
 ---
-[Original post](https://x.com/superalesha/status/2128815286463639607) by @superalesha · added to VibeBench on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration)
+[Original post](https://x.com/superalesha/status/2128815286463639607) by @superalesha · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/superalesha-minimax-m4-starling-murmuration)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._

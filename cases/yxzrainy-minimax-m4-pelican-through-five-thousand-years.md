@@ -1,6 +1,6 @@
 # MiniMax M4: A Pelican Rides Through Five Thousand Years
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years
 
 @YxzRainy had MiniMax M4 make a 20-second one-take 3D cartoon of a pelican on a motorcycle traveling from ancient Egypt to 2026.
 
@@ -40,11 +40,11 @@ Web Audio API 实时合成随时间轴交叉淡变的配乐与环境音（原始
 
 ## Output
 
-[![MiniMax M4: A Pelican Rides Through Five Thousand Years — watch on VibeBench](https://files.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years/x-image-9e6f391bbccc.jpg)](https://www.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years)
+[![MiniMax M4: A Pelican Rides Through Five Thousand Years — watch on EvalCases](https://files.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years/x-image-9e6f391bbccc.jpg)](https://www.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years)
 
 ---
-[Original post](https://x.com/YxzRainy/status/2129476974938833012) by @YxzRainy · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years)
+[Original post](https://x.com/YxzRainy/status/2129476974938833012) by @YxzRainy · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/yxzrainy-minimax-m4-pelican-through-five-thousand-years)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._

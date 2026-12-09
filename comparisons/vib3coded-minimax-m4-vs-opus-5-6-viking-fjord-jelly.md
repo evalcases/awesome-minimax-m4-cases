@@ -1,6 +1,6 @@
 # MiniMax M4 vs Opus 5.6: Viking Fjord Jelly
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly
 
 @vib3coded asked MiniMax M4 and Claude Opus 5.6 to build a Viking fjord village sealed inside a wobbling block of translucent jelly. MiniMax M4: $1.15 and 39 minutes; Opus 5.6: $9.22 and 27 minutes.
 
@@ -111,15 +111,15 @@ Smooth 60 fps on a laptop GPU. A stable fixed-step simulation that resets itself
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.6: Viking Fjord Jelly — watch on VibeBench](https://files.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly/x-image-bf8264648f00.jpg)](https://www.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly)
+[![MiniMax M4 vs Opus 5.6: Viking Fjord Jelly — watch on EvalCases](https://files.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly/x-image-bf8264648f00.jpg)](https://www.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly)
 
 ## What the author said
 
 > I asked both models to make a Viking fjord out of jelly
 
 ---
-[Original post](https://x.com/vib3coded/status/2129942813420769523) by @vib3coded · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly)
+[Original post](https://x.com/vib3coded/status/2129942813420769523) by @vib3coded · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/vib3coded-minimax-m4-vs-opus-5-6-viking-fjord-jelly)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._

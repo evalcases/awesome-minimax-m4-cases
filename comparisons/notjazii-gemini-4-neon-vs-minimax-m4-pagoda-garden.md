@@ -1,6 +1,6 @@
 # Gemini 4 Neon vs MiniMax M4 West Pagoda Garden
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden
 
 A side-by-side video compares Gemini 4 Neon on the left and MiniMax M4 on the right in the same floating pagoda garden. The author says that without the name labels, it would be hard to tell which is which.
 
@@ -13,15 +13,15 @@ A side-by-side video compares Gemini 4 Neon on the left and MiniMax M4 on the ri
 
 ## Side-by-side output
 
-[![Gemini 4 Neon vs MiniMax M4 West Pagoda Garden — watch on VibeBench](https://files.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden/x-image-a9b3218c7630.jpg)](https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden)
+[![Gemini 4 Neon vs MiniMax M4 West Pagoda Garden — watch on EvalCases](https://files.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden/x-image-a9b3218c7630.jpg)](https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden)
 
 ## What the author said
 
 > even in this test, i’m sure if i take names away you won’t be able to tell which one is minimax and which one is neon
 
 ---
-[Original post](https://x.com/notjazii/status/2128842742125985864) by @notjazii · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden)
+[Original post](https://x.com/notjazii/status/2128842742125985864) by @notjazii · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._

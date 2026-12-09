@@ -1,6 +1,6 @@
 # MiniMax M4: Modern Kitchen Explorer
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/nahid-pro09-minimax-m4-modern-kitchen
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/nahid-pro09-minimax-m4-modern-kitchen
 
 nahid_pro09 在回复里贴出完整提示词，让 MiniMax M4 用单个 HTML 和 Three.js 做一个可飞行浏览的现代厨房，可切换昼夜光照、点开意式咖啡机并显示尺寸标注。
 
@@ -46,11 +46,11 @@ CAMERA
 
 ## Output
 
-[![MiniMax M4: Modern Kitchen Explorer — watch on VibeBench](https://files.evalcases.com/cases/nahid-pro09-minimax-m4-modern-kitchen/x-image-81a60a5eb1df.jpg)](https://www.evalcases.com/cases/nahid-pro09-minimax-m4-modern-kitchen)
+[![MiniMax M4: Modern Kitchen Explorer — watch on EvalCases](https://files.evalcases.com/cases/nahid-pro09-minimax-m4-modern-kitchen/x-image-81a60a5eb1df.jpg)](https://www.evalcases.com/cases/nahid-pro09-minimax-m4-modern-kitchen)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/nahid-pro09-minimax-m4-modern-kitchen)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/nahid-pro09-minimax-m4-modern-kitchen)
 
 ---
-[Original post](https://x.com/nahid_pro09/status/2129970099260109264) by @nahid_pro09 · added to VibeBench on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/nahid-pro09-minimax-m4-modern-kitchen)
+[Original post](https://x.com/nahid_pro09/status/2129970099260109264) by @nahid_pro09 · added to EvalCases on 2026-12-09 · [View on evalcases.com](https://www.evalcases.com/cases/nahid-pro09-minimax-m4-modern-kitchen)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._

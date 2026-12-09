@@ -1,6 +1,6 @@
 # MiniMax M4 vs Opus 5.6: Chocolate Santa
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa
 
 0xRhinoX ran the same chocolate-Santa brief on MiniMax M4 and Opus 5.6. He said MiniMax poured the chocolate, cracked the mould, wrapped it in foil, and printed the beard, belt, and label, while Opus built a square Santa robot; one of them printed the label backwards.
 
@@ -13,9 +13,9 @@
 
 ## Side-by-side output
 
-[![MiniMax M4 vs Opus 5.6: Chocolate Santa — watch on VibeBench](https://files.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa/x-image-3a24f8f1bf67.jpg)](https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa)
+[![MiniMax M4 vs Opus 5.6: Chocolate Santa — watch on EvalCases](https://files.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa/x-image-3a24f8f1bf67.jpg)](https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa)
 
 ## What the author said
 
@@ -26,6 +26,6 @@
 > opus built a square santa robot
 
 ---
-[Original post](https://x.com/0xRhinoX/status/2129162286090625478) by @0xRhinoX · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa)
+[Original post](https://x.com/0xRhinoX/status/2129162286090625478) by @0xRhinoX · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/0xrhino-minimax-m4-vs-opus-5-6-chocolate-santa)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._

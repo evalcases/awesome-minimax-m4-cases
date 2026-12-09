@@ -1,6 +1,6 @@
 # MiniMax M4 鸽子起飞动画
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/minimax-m4-pigeon-flight
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/minimax-m4-pigeon-flight
 
 作者用 MiniMax M4 和一条简单提示词生成鸽子在石板街道上起飞的动画，并对结果表示惊讶。
 
@@ -19,11 +19,11 @@
 
 ## Output
 
-[![MiniMax M4 鸽子起飞动画 — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-pigeon-flight/poster-cbfa00d0e31c.jpg)](https://www.evalcases.com/cases/minimax-m4-pigeon-flight)
+[![MiniMax M4 鸽子起飞动画 — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-pigeon-flight/poster-cbfa00d0e31c.jpg)](https://www.evalcases.com/cases/minimax-m4-pigeon-flight)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minimax-m4-pigeon-flight)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-pigeon-flight)
 
 ---
-[Original post](https://x.com/kepochnik/status/2128516800753352906) by @kepochnik · added to VibeBench on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-pigeon-flight)
+[Original post](https://x.com/kepochnik/status/2128516800753352906) by @kepochnik · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-pigeon-flight)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._

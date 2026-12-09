@@ -1,6 +1,6 @@
 # MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship
 
 同一提示词纯代码手搓 3D 太空飞船，上为 MiniMax M4（约 2 小时），下为 ChatGPT-6.2 Astra（约 16 分钟）。作者认为这轮 Astra 在速度和写实度上胜出。
 
@@ -13,9 +13,9 @@
 
 ## Side-by-side output
 
-[![MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships — watch on VibeBench](https://files.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship/x-image-0f95b8f2153d.jpg)](https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship)
+[![MiniMax M4 vs GPT-6.2 Astra: Same-Prompt 3D Spaceships — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship/x-image-0f95b8f2153d.jpg)](https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship)
 
 ## What the author said
 
@@ -26,6 +26,6 @@
 > 国产模型能纯代码搓成 M4 这样已经很强了，但单看这轮的速度和成品，确实是 Astra 赢。
 
 ---
-[Original post](https://x.com/leo114119/status/2128671379595886863) by @leo114119 · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship)
+[Original post](https://x.com/leo114119/status/2128671379595886863) by @leo114119 · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/minimax-m4-vs-gpt-6-2-astra-spaceship)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-minimax-m4-cases/issues/new)._
