@@ -46,7 +46,7 @@ The best real-world MiniMax M4 outputs people posted, picked by [VibeBench](http
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lb1800-minimax-m4-prime-number-film"><img src="assets/thumbs/lb1800-minimax-m4-prime-number-film.jpg" width="200" alt="MiniMax M4: An 88-Second Code-Made Film on Primes and the Riemann Hypothesis"></a><br><a href="cases/lb1800-minimax-m4-prime-number-film.md">MiniMax M4: An 88-Second Code-Made Film on Primes and the Riemann Hypothesis</a> · 👍 84</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-self-intro"><img src="assets/thumbs/ayi-ainotes-minimax-m4-self-intro.jpg" width="200" alt="MiniMax M4 48-Second Self-Introduction"></a><br><a href="cases/ayi-ainotes-minimax-m4-self-intro.md">MiniMax M4 48-Second Self-Introduction</a> · 👍 72</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iam-elias1-minimax-m4-hubble-telescope"><img src="assets/thumbs/iam-elias1-minimax-m4-hubble-telescope.jpg" width="200" alt="MiniMax M4 Interactive Hubble Space Telescope"></a><br><a href="cases/iam-elias1-minimax-m4-hubble-telescope.md">MiniMax M4 Interactive Hubble Space Telescope</a> · 👍 109</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iam-elias1-minimax-m4-hubble-telescope"><img src="assets/thumbs/iam-elias1-minimax-m4-hubble-telescope.jpg" width="200" alt="MiniMax M4 Interactive Hubble Space Telescope"></a><br><a href="cases/iam-elias1-minimax-m4-hubble-telescope.md">MiniMax M4 Interactive Hubble Space Telescope</a> · 👍 108</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minlibuilds-minimax-m4-hourglass-civilization"><img src="assets/thumbs/minlibuilds-minimax-m4-hourglass-civilization.jpg" width="200" alt="MiniMax M4 用一个 HTML 文件写出的《沙漏里的人类文明》"></a><br><a href="cases/minlibuilds-minimax-m4-hourglass-civilization.md">MiniMax M4 用一个 HTML 文件写出的《沙漏里的人类文明》</a> · 👍 75</td>
 </tr>
 <tr>
@@ -91,7 +91,7 @@ The best real-world MiniMax M4 outputs people posted, picked by [VibeBench](http
 </tr>
 </table>
 
-## Comparisons (25)
+## Comparisons (26)
 
 MiniMax M4 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -134,6 +134,7 @@ MiniMax M4 side by side with other models. Each comparison also appears in the o
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video"><img src="assets/thumbs/one2x-m4-vs-opus-5-5-code-video.jpg" width="200" alt="MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos"></a><br><a href="comparisons/one2x-m4-vs-opus-5-5-code-video.md">MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos</a> · 👍 22</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/geekcatx-m4-neon-astra-schwarzschild-black-hole"><img src="assets/thumbs/geekcatx-m4-neon-astra-schwarzschild-black-hole.jpg" width="200" alt="MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole"></a><br><a href="comparisons/geekcatx-m4-neon-astra-schwarzschild-black-hole.md">MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole</a> · 👍 14</td>
 </tr>
 </table>
 
