@@ -9,7 +9,7 @@
 | Models | [MiniMax M4](../README.md) vs [Claude Opus 5.6](https://www.evalcases.com/models/claude-opus-5-6) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@0xRhinoX](https://x.com/0xRhinoX) |
-| Original post | 230k views · 329 likes · 7 reposts · 131 bookmarks · 12 replies (as of 2026-12-08) |
+| Original post | 233k views · 330 likes · 7 reposts · 133 bookmarks · 12 replies (as of 2026-12-09) |
 
 ## Side-by-side output
 

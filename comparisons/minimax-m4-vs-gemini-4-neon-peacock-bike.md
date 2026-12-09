@@ -9,7 +9,7 @@ The same peacock-on-a-bicycle test, shown top to bottom. MiniMax M4 is on top an
 | Models | [MiniMax M4](../README.md) vs [Gemini 4 Neon](https://github.com/evalcases/awesome-gemini-4-neon-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@SahilPanhotra](https://x.com/SahilPanhotra) |
-| Original post | 35k views · 173 likes · 8 reposts · 38 replies (as of 2026-12-07) |
+| Original post | 35k views · 172 likes · 8 reposts · 28 bookmarks · 38 replies (as of 2026-12-08) |
 
 ## Side-by-side output
 

@@ -9,7 +9,7 @@ AYi_AInotes had MiniMax M4 make a 48-second self-introduction that explains the 
 | Model | [MiniMax M4](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@AYi_AInotes](https://x.com/AYi_AInotes) |
-| Original post | 26k views · 69 likes · 9 reposts · 31 bookmarks · 13 replies (as of 2026-12-08) |
+| Original post | 29k views · 72 likes · 9 reposts · 33 bookmarks · 13 replies (as of 2026-12-09) |
 
 ## Output
 

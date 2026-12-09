@@ -10,7 +10,7 @@ MiniMax M4 用 Three.js 把梵高《星月夜》做成可玩的网页 3D 游戏�
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@NFT_Chen](https://x.com/NFT_Chen) |
-| Original post | 14k views · 163 likes · 14 reposts · 7 replies (as of 2026-12-07) |
+| Original post | 15k views · 166 likes · 15 reposts · 38 bookmarks · 7 replies (as of 2026-12-08) |
 
 ## Prompt
 

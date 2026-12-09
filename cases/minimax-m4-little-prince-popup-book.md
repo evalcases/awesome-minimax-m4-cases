@@ -9,7 +9,7 @@ MiniMax M4 早期访问下做出可在浏览器里翻页、拉页签的《小王
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@alannnfx](https://x.com/alannnfx) |
-| Original post | 25k views · 232 likes · 1 reposts · 10 replies (as of 2026-12-07) |
+| Original post | 25k views · 178 likes · 1 reposts · 12 bookmarks · 10 replies (as of 2026-12-08) |
 
 ## Prompt
 

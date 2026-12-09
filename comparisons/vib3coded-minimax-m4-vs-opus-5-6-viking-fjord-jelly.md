@@ -10,7 +10,7 @@
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | Shader |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 2k views · 61 likes · 14 reposts · 33 bookmarks · 22 replies (as of 2026-12-08) |
+| Original post | 5.4k views · 109 likes · 15 reposts · 52 bookmarks · 25 replies (as of 2026-12-08) |
 
 ## Prompt
 

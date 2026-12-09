@@ -9,7 +9,7 @@ MiniMax M4 做出可在浏览器里奔跑、上船并飞向沙虫的沙漠场景
 | Model | [MiniMax M4](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@0xagentera](https://x.com/0xagentera) |
-| Original post | 40k views · 223 likes · 2 reposts · 3 replies (as of 2026-12-07) |
+| Original post | 40k views · 220 likes · 2 reposts · 13 bookmarks · 3 replies (as of 2026-12-08) |
 
 ## Prompt
 

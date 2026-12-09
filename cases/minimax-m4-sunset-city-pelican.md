@@ -9,7 +9,7 @@ MiniMax M4 内测生成都市落日版鹊鸛骑自行车动画，作者描述运
 | Model | [MiniMax M4](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@NFT_Chen](https://x.com/NFT_Chen) |
-| Original post | 23k views · 164 likes · 9 reposts · 16 replies (as of 2026-12-07) |
+| Original post | 23k views · 164 likes · 9 reposts · 29 bookmarks · 16 replies (as of 2026-12-08) |
 
 ## Prompt
 
