@@ -9,7 +9,7 @@ A side-by-side video compares Gemini 4 Neon on the left and MiniMax M4 on the ri
 | Models | [Gemini 4 Neon](https://github.com/evalcases/awesome-gemini-4-neon-cases) vs [MiniMax M4](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@notjazii](https://x.com/notjazii) |
-| Original post | 5k views · 148 likes · 2 reposts · 21 bookmarks · 24 replies (as of 2026-12-08) |
+| Original post | 5.1k views · 148 likes · 2 reposts · 21 bookmarks · 24 replies (as of 2026-12-09) |
 
 ## Side-by-side output
 
