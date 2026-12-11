@@ -9,7 +9,7 @@
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@CommandCodeAI](https://x.com/CommandCodeAI) |
-| Original post | 20k views · 184 likes · 9 reposts · 24 bookmarks · 9 replies (as of 2026-12-08) |
+| Original post | 21k views · 184 likes · 9 reposts · 24 bookmarks · 9 replies (as of 2026-12-11) |
 
 ## Output
 

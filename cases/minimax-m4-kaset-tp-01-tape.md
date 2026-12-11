@@ -10,7 +10,7 @@
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | One-shot, WebGL / WebGPU |
 | Author | [@op7418](https://x.com/op7418) |
-| Original post | 40k views · 265 likes · 27 reposts · 201 bookmarks · 46 replies (as of 2026-12-08) |
+| Original post | 41k views · 266 likes · 28 reposts · 202 bookmarks · 46 replies (as of 2026-12-11) |
 
 ## Prompt
 

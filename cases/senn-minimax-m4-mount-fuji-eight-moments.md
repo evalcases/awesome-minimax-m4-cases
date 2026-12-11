@@ -9,7 +9,7 @@ Part 2 of the author's MiniMax M4 series: a browser scene of Mount Fuji with a f
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@senn_official](https://x.com/senn_official) |
-| Original post | 12k views · 33 likes · 0 reposts · 14 bookmarks · 6 replies (as of 2026-12-08) |
+| Original post | 12k views · 33 likes · 0 reposts · 12 bookmarks · 6 replies (as of 2026-12-11) |
 
 ## Output
 
