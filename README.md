@@ -134,7 +134,7 @@ MiniMax M4 side by side with other models. Each comparison also appears in the o
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/askklaus-minimax-m4-vs-opus-5-5-nfs-game"><img src="assets/thumbs/askklaus-minimax-m4-vs-opus-5-5-nfs-game.jpg" width="200" alt="MiniMax M4 vs Opus 5.5: Need for Speed-Inspired Game"></a><br><a href="comparisons/askklaus-minimax-m4-vs-opus-5-5-nfs-game.md">MiniMax M4 vs Opus 5.5: Need for Speed-Inspired Game</a> · 👍 25</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video"><img src="assets/thumbs/one2x-m4-vs-opus-5-5-code-video.jpg" width="200" alt="MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos"></a><br><a href="comparisons/one2x-m4-vs-opus-5-5-code-video.md">MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos</a> · 👍 22</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/one2x-m4-vs-opus-5-5-code-video"><img src="assets/thumbs/one2x-m4-vs-opus-5-5-code-video.jpg" width="200" alt="MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos"></a><br><a href="comparisons/one2x-m4-vs-opus-5-5-code-video.md">MiniMax M4 vs Opus 5.5 Pure-Code WebGL Videos</a> · 👍 24</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/geekcatx-m4-neon-astra-schwarzschild-black-hole"><img src="assets/thumbs/geekcatx-m4-neon-astra-schwarzschild-black-hole.jpg" width="200" alt="MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole"></a><br><a href="comparisons/geekcatx-m4-neon-astra-schwarzschild-black-hole.md">MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole</a> · 👍 14</td>
 </tr>
 </table>

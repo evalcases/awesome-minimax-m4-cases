@@ -9,7 +9,7 @@ MiniMax M4 called Tripo for eight stalls and props, then built a lantern-lit nig
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@maren_arc](https://x.com/maren_arc) |
-| Original post | 12k views · 34 likes · 0 reposts · 12 bookmarks · 4 replies (as of 2026-12-08) |
+| Original post | 12k views · 34 likes · 0 reposts · 11 bookmarks · 4 replies (as of 2026-12-11) |
 
 ## Output
 

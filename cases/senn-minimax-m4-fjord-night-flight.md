@@ -9,7 +9,7 @@ MiniMax M4 wrote a night flight through the fjords that runs in a browser tab, w
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@senn_official](https://x.com/senn_official) |
-| Original post | 13k views · 37 likes · 0 reposts · 14 bookmarks · 5 replies (as of 2026-12-08) |
+| Original post | 13k views · 37 likes · 0 reposts · 14 bookmarks · 5 replies (as of 2026-12-11) |
 
 ## Output
 

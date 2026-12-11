@@ -10,7 +10,7 @@ MiniMax M4 built a single-take drone swarm short film that runs live in the brow
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@aijoey](https://x.com/aijoey) |
-| Original post | 5.3k views · 46 likes · 0 reposts · 8 bookmarks · 10 replies (as of 2026-12-08) |
+| Original post | 5.3k views · 46 likes · 0 reposts · 8 bookmarks · 10 replies (as of 2026-12-11) |
 
 ## Output
 
