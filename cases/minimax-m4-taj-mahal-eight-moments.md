@@ -9,7 +9,7 @@ MiniMax M4 built a browser scene of the Taj Mahal that moves through eight light
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@senn_official](https://x.com/senn_official) |
-| Original post | 11k views · 47 likes · 2 reposts · 16 bookmarks · 8 replies (as of 2026-12-08) |
+| Original post | 11k views · 47 likes · 2 reposts · 16 bookmarks · 8 replies (as of 2026-12-11) |
 
 ## Output
 

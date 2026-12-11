@@ -9,7 +9,7 @@ MiniMax M4 built a pop-up book of a tiny paper city. Turning a page unfolds a la
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@whoisnilo](https://x.com/whoisnilo) |
-| Original post | 13k views · 35 likes · 0 reposts · 13 bookmarks · 6 replies (as of 2026-12-08) |
+| Original post | 13k views · 35 likes · 0 reposts · 13 bookmarks · 6 replies (as of 2026-12-11) |
 
 ## Output
 
