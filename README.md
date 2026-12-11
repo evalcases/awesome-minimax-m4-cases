@@ -87,7 +87,7 @@ The best real-world MiniMax M4 outputs people posted, picked by [EvalCases](http
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nft-chen-minimax-m4-west-lake-paper"><img src="assets/thumbs/nft-chen-minimax-m4-west-lake-paper.jpg" width="200" alt="MiniMax M4 Paper-Art Hangzhou West Lake"></a><br><a href="cases/nft-chen-minimax-m4-west-lake-paper.md">MiniMax M4 Paper-Art Hangzhou West Lake</a> · 👍 29</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-cyberpunk-neon-racer"><img src="assets/thumbs/minimax-m4-cyberpunk-neon-racer.jpg" width="200" alt="MiniMax M4 写出赛博雨夜 3D 霓虹赛车"></a><br><a href="cases/minimax-m4-cyberpunk-neon-racer.md">MiniMax M4 写出赛博雨夜 3D 霓虹赛车</a> · 👍 17</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-cyberpunk-neon-racer"><img src="assets/thumbs/minimax-m4-cyberpunk-neon-racer.jpg" width="200" alt="MiniMax M4 写出赛博雨夜 3D 霓虹赛车"></a><br><a href="cases/minimax-m4-cyberpunk-neon-racer.md">MiniMax M4 写出赛博雨夜 3D 霓虹赛车</a> · 👍 18</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xagentera-minimax-m4-sagrada-familia-morning"><img src="assets/thumbs/0xagentera-minimax-m4-sagrada-familia-morning.jpg" width="200" alt="MiniMax M4 Morning Light in the Sagrada Família"></a><br><a href="cases/0xagentera-minimax-m4-sagrada-familia-morning.md">MiniMax M4 Morning Light in the Sagrada Família</a> · 👍 7</td>
 </tr>
 </table>

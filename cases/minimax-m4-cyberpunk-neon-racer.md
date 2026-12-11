@@ -10,7 +10,7 @@
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@xiaomovps](https://x.com/xiaomovps) |
-| Original post | 24k views · 17 likes · 0 reposts · 1 bookmarks · 14 replies (as of 2026-12-08) |
+| Original post | 26k views · 18 likes · 0 reposts · 1 bookmarks · 14 replies (as of 2026-12-11) |
 
 ## Output
 
