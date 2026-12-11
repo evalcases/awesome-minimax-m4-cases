@@ -7,7 +7,7 @@
 The best real-world MiniMax M4 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** MiniMax  
-**Released:** 2026-12-03  
+**Released:** 2026-12-02  
 **On EvalCases:** https://www.evalcases.com/models/minimax-m4
 
 ## Cases (51)
