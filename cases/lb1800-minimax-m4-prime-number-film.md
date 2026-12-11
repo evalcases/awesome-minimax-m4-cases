@@ -9,7 +9,7 @@ lb1800 gave MiniMax M4 eleven narration segments and no assets, and it wrote the
 | Model | [MiniMax M4](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@lb1800](https://x.com/lb1800) |
-| Original post | 54k views · 84 likes · 5 reposts · 30 bookmarks · 47 replies (as of 2026-12-08) |
+| Original post | 54k views · 85 likes · 5 reposts · 30 bookmarks · 49 replies (as of 2026-12-11) |
 
 ## Output
 

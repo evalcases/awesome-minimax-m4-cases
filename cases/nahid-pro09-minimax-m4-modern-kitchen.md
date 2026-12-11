@@ -10,7 +10,7 @@ nahid_pro09 在回复里贴出完整提示词，让 MiniMax M4 用单个 HTML �
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@nahid_pro09](https://x.com/nahid_pro09) |
-| Original post | 4.8k views · 113 likes · 5 reposts · 71 bookmarks · 9 replies (as of 2026-12-09) |
+| Original post | 5.5k views · 108 likes · 5 reposts · 68 bookmarks · 9 replies (as of 2026-12-11) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Charl1ehimself](https://x.com/Charl1ehimself) |
-| Original post | 7.2k views · 29 likes · 1 reposts · 7 bookmarks · 4 replies (as of 2026-12-08) |
+| Original post | 7.3k views · 29 likes · 1 reposts · 7 bookmarks · 4 replies (as of 2026-12-11) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ AYi_AInotes asked MiniMax M4 in one sentence for a multi-style pelican-on-a-bicy
 | Model | [MiniMax M4](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@AYi_AInotes](https://x.com/AYi_AInotes) |
-| Original post | 5.2k views · 27 likes · 3 reposts · 10 bookmarks · 18 replies (as of 2026-12-08) |
+| Original post | 5.4k views · 28 likes · 3 reposts · 10 bookmarks · 18 replies (as of 2026-12-11) |
 
 ## Output
 

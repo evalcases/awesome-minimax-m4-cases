@@ -10,7 +10,7 @@ superalesha (@superalesha) asked MiniMax M4 in Claude Code CLI to make an anime-
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | WebGL / WebGPU |
 | Author | [@superalesha](https://x.com/superalesha) |
-| Original post | 15k views · 390 likes · 14 reposts · 106 bookmarks · 42 replies (as of 2026-12-08) |
+| Original post | 16k views · 391 likes · 14 reposts · 107 bookmarks · 42 replies (as of 2026-12-11) |
 
 ## Prompt
 
