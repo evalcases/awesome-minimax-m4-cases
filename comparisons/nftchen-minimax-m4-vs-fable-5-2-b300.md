@@ -9,7 +9,7 @@
 | Models | [MiniMax M4](../README.md) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@NFT_Chen](https://x.com/NFT_Chen) |
-| Original post | 8.8k views · 81 likes · 2 reposts · 14 bookmarks · 10 replies (as of 2026-12-11) |
+| Original post | 8.8k views · 81 likes · 2 reposts · 14 bookmarks · 10 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 
