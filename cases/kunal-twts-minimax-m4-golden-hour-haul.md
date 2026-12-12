@@ -10,7 +10,7 @@ kunal_twts had MiniMax M4 build a top-down browser game in 4 hours 8 minutes, in
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@kunal_twts](https://x.com/kunal_twts) |
-| Original post | 1.7k views · 83 likes · 5 reposts · 8 bookmarks · 13 replies (as of 2026-12-11) |
+| Original post | 1.7k views · 81 likes · 5 reposts · 8 bookmarks · 13 replies (as of 2026-12-12) |
 
 ## Prompt
 

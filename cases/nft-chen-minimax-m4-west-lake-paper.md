@@ -9,7 +9,7 @@ NFT_Chen posted a MiniMax M4 paper-craft film of Hangzhou's West Lake, with the 
 | Model | [MiniMax M4](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@NFT_Chen](https://x.com/NFT_Chen) |
-| Original post | 7.8k views · 29 likes · 2 reposts · 3 bookmarks · 2 replies (as of 2026-12-11) |
+| Original post | 7.8k views · 29 likes · 2 reposts · 3 bookmarks · 2 replies (as of 2026-12-12) |
 
 ## Output
 

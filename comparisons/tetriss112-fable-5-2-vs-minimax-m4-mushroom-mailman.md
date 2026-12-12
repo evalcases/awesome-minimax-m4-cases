@@ -10,7 +10,7 @@ Tetriss112 (@Tetriss112) ran the same one-shot Three.js prompt on Fable 5.2 and 
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | One-shot, Three.js |
 | Author | [@Tetriss112](https://x.com/Tetriss112) |
-| Original post | 5.2k views · 55 likes · 4 reposts · 20 bookmarks · 10 replies (as of 2026-12-11) |
+| Original post | 5.2k views · 55 likes · 4 reposts · 20 bookmarks · 10 replies (as of 2026-12-12) |
 
 ## Prompt
 

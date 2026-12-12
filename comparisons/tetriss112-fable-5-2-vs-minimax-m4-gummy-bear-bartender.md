@@ -10,7 +10,7 @@ Tetriss112 (@Tetriss112) gave Fable 5.2 and MiniMax M4 the same one-shot prompt 
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | One-shot |
 | Author | [@Tetriss112](https://x.com/Tetriss112) |
-| Original post | 4.4k views · 65 likes · 3 reposts · 24 bookmarks · 18 replies (as of 2026-12-11) |
+| Original post | 4.4k views · 65 likes · 3 reposts · 24 bookmarks · 18 replies (as of 2026-12-12) |
 
 ## Prompt
 

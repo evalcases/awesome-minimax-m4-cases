@@ -9,7 +9,7 @@ monokern gave MiniMax M4 one prompt at xhigh effort plus a castle photo and got 
 | Model | [MiniMax M4](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@monokern](https://x.com/monokern) |
-| Original post | 8.4k views · 82 likes · 3 reposts · 41 bookmarks · 18 replies (as of 2026-12-11) |
+| Original post | 8.4k views · 82 likes · 3 reposts · 41 bookmarks · 18 replies (as of 2026-12-12) |
 
 ## Output
 

@@ -9,7 +9,7 @@ NFT_Chen 用作者在串推里公开的完整提示词「百变鹈鹕」，让 M
 | Model | [MiniMax M4](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@NFT_Chen](https://x.com/NFT_Chen) |
-| Original post | 7.7k views · 65 likes · 3 reposts · 15 bookmarks · 7 replies (as of 2026-12-11) |
+| Original post | 7.9k views · 65 likes · 3 reposts · 16 bookmarks · 7 replies (as of 2026-12-12) |
 
 ## Prompt
 
