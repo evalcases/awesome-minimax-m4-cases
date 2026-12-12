@@ -9,7 +9,7 @@ AlicanKiraz0 gave four models the same offline HTML Port Crane Chess task: three
 | Models | [MiniMax M4](../README.md) vs [Amazon Ergo 1.0](https://www.evalcases.com/models/amazon-ergo-1-0) vs [Qwen4-35B-A3B](https://github.com/evalcases/awesome-qwen4-35b-a3b-cases) vs [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@AlicanKiraz0](https://x.com/AlicanKiraz0) |
-| Original post | 10k views · 110 likes · 2 reposts · 52 bookmarks · 12 replies (as of 2026-12-11) |
+| Original post | 11k views · 110 likes · 2 reposts · 52 bookmarks · 12 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

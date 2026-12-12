@@ -9,7 +9,7 @@
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@0xagentera](https://x.com/0xagentera) |
-| Original post | 29k views · 7 likes · 1 reposts · 3 bookmarks · 1 replies (as of 2026-12-11) |
+| Original post | 29k views · 7 likes · 1 reposts · 3 bookmarks · 1 replies (as of 2026-12-12) |
 
 ## Output
 

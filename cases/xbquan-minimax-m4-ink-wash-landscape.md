@@ -9,7 +9,7 @@ xbquan shared a MiniMax M4 coded frontend in an ink-wash style: mist over water,
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@xbquan](https://x.com/xbquan) |
-| Original post | 4.1k views · 60 likes · 2 reposts · 9 bookmarks · 32 replies (as of 2026-12-11) |
+| Original post | 4.2k views · 60 likes · 2 reposts · 9 bookmarks · 32 replies (as of 2026-12-12) |
 
 ## Output
 

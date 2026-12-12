@@ -9,7 +9,7 @@ maren_arc had MiniMax M4 build Rue du Cloître-Notre-Dame from morning to evenin
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@maren_arc](https://x.com/maren_arc) |
-| Original post | 14k views · 33 likes · 3 reposts · 14 bookmarks · 4 replies (as of 2026-12-11) |
+| Original post | 14k views · 33 likes · 3 reposts · 14 bookmarks · 4 replies (as of 2026-12-12) |
 
 ## Output
 

@@ -9,7 +9,7 @@ senn_official had MiniMax M4 raise Atlantis again in a single HTML file, with fi
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@senn_official](https://x.com/senn_official) |
-| Original post | 13k views · 22 likes · 0 reposts · 16 bookmarks · 5 replies (as of 2026-12-11) |
+| Original post | 13k views · 22 likes · 0 reposts · 16 bookmarks · 5 replies (as of 2026-12-12) |
 
 ## Output
 
