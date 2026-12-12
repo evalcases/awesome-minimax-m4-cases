@@ -9,7 +9,7 @@ MiniMax M4 built a tiny autumn island entirely in code, then flew the camera int
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@whoisnilo](https://x.com/whoisnilo) |
-| Original post | 11k views · 38 likes · 2 reposts · 15 bookmarks · 6 replies (as of 2026-12-11) |
+| Original post | 11k views · 38 likes · 2 reposts · 15 bookmarks · 6 replies (as of 2026-12-12) |
 
 ## Output
 

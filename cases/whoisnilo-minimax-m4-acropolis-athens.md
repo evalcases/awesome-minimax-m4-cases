@@ -9,7 +9,7 @@ whoisnilo rebuilt the 5th-century-BC Acropolis of Athens with MiniMax M4 in one 
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@whoisnilo](https://x.com/whoisnilo) |
-| Original post | 12k views · 33 likes · 3 reposts · 13 bookmarks · 4 replies (as of 2026-12-09) |
+| Original post | 12k views · 32 likes · 3 reposts · 13 bookmarks · 4 replies (as of 2026-12-11) |
 
 ## Output
 

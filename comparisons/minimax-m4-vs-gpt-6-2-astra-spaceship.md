@@ -9,7 +9,7 @@
 | Models | [MiniMax M4](../README.md) vs [GPT-6.2 Astra](https://github.com/evalcases/awesome-gpt-6-2-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@leo114119](https://x.com/leo114119) |
-| Original post | 9k views · 32 likes · 3 reposts · 11 bookmarks · 19 replies (as of 2026-12-11) |
+| Original post | 9k views · 32 likes · 3 reposts · 11 bookmarks · 19 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

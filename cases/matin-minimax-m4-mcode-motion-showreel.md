@@ -9,7 +9,7 @@ MatinSenPai used MiniMax M4 on Effort Medium to make a 15-second typography and 
 | Model | [MiniMax M4](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@MatinSenPai](https://x.com/MatinSenPai) |
-| Original post | 6.1k views · 161 likes · 1 reposts · 74 bookmarks · 8 replies (as of 2026-12-09) |
+| Original post | 6.1k views · 162 likes · 1 reposts · 74 bookmarks · 8 replies (as of 2026-12-11) |
 
 ## Output
 

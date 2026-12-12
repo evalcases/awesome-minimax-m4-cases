@@ -10,7 +10,7 @@ Bhavani_00007 asked MiniMax M4 and Kimi K3.1 Pro to build an AAA photorealistic 
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@Bhavani_00007](https://x.com/Bhavani_00007) |
-| Original post | 3.7k views · 67 likes · 6 reposts · 6 bookmarks · 22 replies (as of 2026-12-09) |
+| Original post | 3.7k views · 67 likes · 6 reposts · 6 bookmarks · 22 replies (as of 2026-12-11) |
 
 ## Side-by-side output
 

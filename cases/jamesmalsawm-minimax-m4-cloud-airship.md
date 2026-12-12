@@ -9,7 +9,7 @@ JamesMalsawm shows a cinematic MiniMax M4 scene of an ornate airship sailing abo
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@JamesMalsawm](https://x.com/JamesMalsawm) |
-| Original post | 3.8k views · 67 likes · 2 reposts · 10 bookmarks · 26 replies (as of 2026-12-09) |
+| Original post | 3.9k views · 67 likes · 2 reposts · 10 bookmarks · 26 replies (as of 2026-12-11) |
 
 ## Output
 

@@ -9,7 +9,7 @@ GeekCatX compared MiniMax M4, Gemini 4 Neon, and GPT 6.2 Astra on the same singl
 | Models | [MiniMax M4](../README.md) vs [Gemini 4 Neon](https://github.com/evalcases/awesome-gemini-4-neon-cases) vs [GPT-6.2 Astra](https://github.com/evalcases/awesome-gpt-6-2-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@GeekCatX](https://x.com/GeekCatX) |
-| Original post | 5k views · 14 likes · 0 reposts · 9 bookmarks · 6 replies (as of 2026-12-09) |
+| Original post | 5.1k views · 14 likes · 0 reposts · 9 bookmarks · 6 replies (as of 2026-12-11) |
 
 ## Prompt
 

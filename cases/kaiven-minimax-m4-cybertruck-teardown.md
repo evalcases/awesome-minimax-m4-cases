@@ -9,7 +9,7 @@ MiniMax M4 built an interactive Cybertruck you can lift the stainless steel off 
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@Kaiven_official](https://x.com/Kaiven_official) |
-| Original post | 1.4M views · 34 likes · 1 reposts · 27 bookmarks · 3 replies (as of 2026-12-11) |
+| Original post | 1.4M views · 34 likes · 1 reposts · 27 bookmarks · 3 replies (as of 2026-12-12) |
 
 ## Output
 

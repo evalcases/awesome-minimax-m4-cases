@@ -10,7 +10,7 @@
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@ziwenxu_](https://x.com/ziwenxu_) |
-| Original post | 5.1k views · 19 likes · 0 reposts · 4 bookmarks · 5 replies (as of 2026-12-11) |
+| Original post | 5.1k views · 19 likes · 0 reposts · 4 bookmarks · 5 replies (as of 2026-12-12) |
 
 ## Output
 

@@ -9,7 +9,7 @@ iam_elias1 shows an interactive 3D Hubble Space Telescope built by MiniMax M4, w
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@iam_elias1](https://x.com/iam_elias1) |
-| Original post | 14k views · 108 likes · 1 reposts · 1 bookmarks · 2 replies (as of 2026-12-09) |
+| Original post | 14k views · 105 likes · 1 reposts · 1 bookmarks · 2 replies (as of 2026-12-11) |
 
 ## Output
 
