@@ -9,7 +9,7 @@ AYi_AInotes says MiniMax M4 made a 24-second film, 《一个中字，一条弧�
 | Model | [MiniMax M4](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@AYi_AInotes](https://x.com/AYi_AInotes) |
-| Original post | 7.6k views · 35 likes · 5 reposts · 16 bookmarks · 8 replies (as of 2026-12-11) |
+| Original post | 7.9k views · 36 likes · 5 reposts · 16 bookmarks · 8 replies (as of 2026-12-12) |
 
 ## Output
 
