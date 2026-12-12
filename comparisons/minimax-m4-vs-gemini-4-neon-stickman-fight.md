@@ -9,7 +9,7 @@ The same stickman-fight task, shown top to bottom. MiniMax M4 (Max) is on top an
 | Models | [MiniMax M4](../README.md) vs [Gemini 4 Neon](https://github.com/evalcases/awesome-gemini-4-neon-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@DanielZambrini](https://x.com/DanielZambrini) |
-| Original post | 7.6k views · 42 likes · 3 reposts · 6 bookmarks · 13 replies (as of 2026-12-11) |
+| Original post | 7.6k views · 41 likes · 3 reposts · 6 bookmarks · 13 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

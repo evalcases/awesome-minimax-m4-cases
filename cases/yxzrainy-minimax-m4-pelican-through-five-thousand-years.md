@@ -10,7 +10,7 @@
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Three.js, WebGL / WebGPU |
 | Author | [@YxzRainy](https://x.com/YxzRainy) |
-| Original post | 23k views · 140 likes · 2 reposts · 13 bookmarks · 82 replies (as of 2026-12-11) |
+| Original post | 23k views · 140 likes · 2 reposts · 13 bookmarks · 82 replies (as of 2026-12-12) |
 
 ## Prompt
 

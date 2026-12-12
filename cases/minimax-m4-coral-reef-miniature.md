@@ -9,7 +9,7 @@ MiniMax M4 built a live coral reef in one HTML file. You can zoom in on brain co
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@0xKitsui](https://x.com/0xKitsui) |
-| Original post | 212k views · 28 likes · 0 reposts · 12 bookmarks · 5 replies (as of 2026-12-11) |
+| Original post | 212k views · 28 likes · 0 reposts · 12 bookmarks · 5 replies (as of 2026-12-12) |
 
 ## Output
 

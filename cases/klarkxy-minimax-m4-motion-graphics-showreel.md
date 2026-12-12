@@ -9,7 +9,7 @@ klarkxy 用 KoKoQwQ46 分享的提示词，让 MiniMax M4 做了一段 15 秒动
 | Model | [MiniMax M4](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@klarkxy](https://x.com/klarkxy) |
-| Original post | 10k views · 76 likes · 4 reposts · 36 bookmarks · 23 replies (as of 2026-12-11) |
+| Original post | 10k views · 76 likes · 4 reposts · 36 bookmarks · 23 replies (as of 2026-12-12) |
 
 ## Prompt
 

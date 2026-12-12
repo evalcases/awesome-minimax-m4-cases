@@ -10,7 +10,7 @@ The same one-shot prompt, run without vision and at highest thinking effort. Min
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | One-shot |
 | Author | [@ItsmeAjayKV](https://x.com/ItsmeAjayKV) |
-| Original post | 2.6k views · 54 likes · 1 reposts · 4 bookmarks · 6 replies (as of 2026-12-11) |
+| Original post | 2.6k views · 54 likes · 1 reposts · 4 bookmarks · 6 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 
