@@ -9,7 +9,7 @@ slash1sol gives MiniMax M4 a simple snowboard HTML scene and gets back a richer 
 | Model | [MiniMax M4](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@slash1sol](https://x.com/slash1sol) |
-| Original post | 3.9k views · 71 likes · 5 reposts · 47 bookmarks · 23 replies (as of 2026-12-12) |
+| Original post | 31k views · 77 likes · 1 reposts · 51 bookmarks · 23 replies (as of 2026-12-12) |
 
 ## Output
 
