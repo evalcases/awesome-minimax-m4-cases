@@ -10,7 +10,7 @@ MiniMax M4, used with skills and Three.js, built an autumn market-square scene i
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | One-shot, Three.js |
 | Author | [@Haleeeemahh](https://x.com/Haleeeemahh) |
-| Original post | 13k views · 182 likes · 6 reposts · 71 bookmarks · 27 replies (as of 2026-12-13) |
+| Original post | 13k views · 182 likes · 6 reposts · 71 bookmarks · 27 replies (as of 2026-12-14) |
 
 ## Output
 
