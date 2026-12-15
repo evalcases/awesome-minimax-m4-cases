@@ -9,7 +9,7 @@
 | Model | [MiniMax M4](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@exploraX_](https://x.com/exploraX_) |
-| Original post | 13k views · 108 likes · 7 reposts · 29 bookmarks · 7 replies (as of 2026-12-14) |
+| Original post | 13k views · 108 likes · 7 reposts · 29 bookmarks · 7 replies (as of 2026-12-15) |
 
 ## Output
 
