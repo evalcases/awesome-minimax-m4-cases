@@ -9,7 +9,7 @@ Cranefomo asks MiniMax M4 to build a neon Miami chase game that runs in the brow
 | Model | [MiniMax M4](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Cranefomo](https://x.com/Cranefomo) |
-| Original post | 214k views · 49 likes · 1 reposts · 26 bookmarks · 13 replies (as of 2026-12-14) |
+| Original post | 223k views · 50 likes · 1 reposts · 26 bookmarks · 13 replies (as of 2026-12-15) |
 
 ## Output
 
