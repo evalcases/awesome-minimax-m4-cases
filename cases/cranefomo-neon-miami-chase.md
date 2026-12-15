@@ -13,9 +13,9 @@ Cranefomo asks MiniMax M4 to build a neon Miami chase game that runs in the brow
 
 ## Output
 
-[![MiniMax M4: Neon Miami Browser Chase Game — watch on EvalCases](https://files.evalcases.com/cases/cranefomo-neon-miami-chase/x-poster-030963a40322.jpg)](https://www.evalcases.com/cases/cranefomo-neon-miami-chase)
+[![MiniMax M4: Neon Miami Browser Chase Game](https://files.evalcases.com/cases/cranefomo-neon-miami-chase/x-poster-030963a40322.jpg)](https://www.evalcases.com/cases/cranefomo-neon-miami-chase)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/cranefomo-neon-miami-chase)
+[Output link](https://cranefomo.github.io/vice-nights)
 
 ---
 [Original post](https://x.com/Cranefomo/status/2131452591183732862) by @Cranefomo · added to EvalCases on 2026-12-12 · [View on evalcases.com](https://www.evalcases.com/cases/cranefomo-neon-miami-chase)

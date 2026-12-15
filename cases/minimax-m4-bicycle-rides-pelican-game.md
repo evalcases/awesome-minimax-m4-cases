@@ -19,9 +19,9 @@
 
 ## Output
 
-[![A Game Where the Bicycle Rides the Pelican — watch on EvalCases](https://files.evalcases.com/cases/minimax-m4-bicycle-rides-pelican-game/poster-597cbc5d628d.jpg)](https://www.evalcases.com/cases/minimax-m4-bicycle-rides-pelican-game)
+[![A Game Where the Bicycle Rides the Pelican](https://files.evalcases.com/cases/minimax-m4-bicycle-rides-pelican-game/cover-7998f6130dc5.jpg)](https://www.evalcases.com/cases/minimax-m4-bicycle-rides-pelican-game)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/minimax-m4-bicycle-rides-pelican-game)
+[Output link](https://bmx-on-a-pelican.deed.page/)
 
 **Note:** 作者写明 MiniMax M4（曾用代号 M78）+ OpenGame，大约一小时、多轮测试，因此不打 one-shot。OpenGame 是工具不是模型。提示词未提供。
 

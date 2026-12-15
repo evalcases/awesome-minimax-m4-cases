@@ -13,9 +13,9 @@
 
 ## Output
 
-[![MiniMax M4 用纯 JavaScript 做出 2.6 公里砂石拉力赛 — watch on EvalCases](https://files.evalcases.com/cases/explorax-minimax-m4-monsoon-rally/x-image-cfa036fb142c.jpg)](https://www.evalcases.com/cases/explorax-minimax-m4-monsoon-rally)
+[![MiniMax M4 用纯 JavaScript 做出 2.6 公里砂石拉力赛](https://files.evalcases.com/cases/explorax-minimax-m4-monsoon-rally/x-image-cfa036fb142c.jpg)](https://www.evalcases.com/cases/explorax-minimax-m4-monsoon-rally)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/explorax-minimax-m4-monsoon-rally)
+[Output link](https://moh4696.github.io/monsoon-rally/)
 
 **Run metrics:** total 36000.0s
 

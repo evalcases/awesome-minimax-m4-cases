@@ -13,9 +13,9 @@
 
 ## Output
 
-[![MiniMax M4 Morning Light in the Sagrada Família — watch on EvalCases](https://files.evalcases.com/cases/0xagentera-minimax-m4-sagrada-familia-morning/poster-eb839c155ff0.jpg)](https://www.evalcases.com/cases/0xagentera-minimax-m4-sagrada-familia-morning)
+[![MiniMax M4 Morning Light in the Sagrada Família](https://files.evalcases.com/cases/0xagentera-minimax-m4-sagrada-familia-morning/poster-eb839c155ff0.jpg)](https://www.evalcases.com/cases/0xagentera-minimax-m4-sagrada-familia-morning)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/0xagentera-minimax-m4-sagrada-familia-morning)
+[Output link](https://www.benchclub.ai/p/45345749-767e-4147-be82-96d45df5576a)
 
 ---
 [Original post](https://x.com/0xagentera/status/2129235328997429248) by @0xagentera · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/0xagentera-minimax-m4-sagrada-familia-morning)
