@@ -9,7 +9,7 @@ MiniMax M4 coded a 30-second AW27 Paris fashion lookbook: three 3D character loo
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@vikktorrrre](https://x.com/vikktorrrre) |
-| Original post | 20k views · 167 likes · 3 reposts · 16 bookmarks · 13 replies (as of 2026-12-15) |
+| Original post | 20k views · 166 likes · 3 reposts · 16 bookmarks · 13 replies (as of 2026-12-16) |
 
 ## Output
 

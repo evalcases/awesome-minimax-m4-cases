@@ -9,7 +9,7 @@
 | Model | [MiniMax M4](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@trikcode](https://x.com/trikcode) |
-| Original post | 13k views · 35 likes · 3 reposts · 2 bookmarks · 13 replies (as of 2026-12-15) |
+| Original post | 13k views · 35 likes · 3 reposts · 2 bookmarks · 13 replies (as of 2026-12-16) |
 
 ## Output
 
