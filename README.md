@@ -10,7 +10,7 @@ The best real-world MiniMax M4 outputs people posted, picked by [EvalCases](http
 **Released:** 2026-12-02  
 **On EvalCases:** https://www.evalcases.com/models/minimax-m4
 
-## Cases (56)
+## Cases (55)
 
 <table>
 <tr>
@@ -86,13 +86,12 @@ The best real-world MiniMax M4 outputs people posted, picked by [EvalCases](http
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/senn-minimax-m4-atlantis-myth"><img src="assets/thumbs/senn-minimax-m4-atlantis-myth.jpg" width="200" alt="MiniMax M4 Five Scenes of Atlantis"></a><br><a href="cases/senn-minimax-m4-atlantis-myth.md">MiniMax M4 Five Scenes of Atlantis</a> · 👍 20</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-hejiao-short"><img src="assets/thumbs/minimax-m4-hejiao-short.jpg" width="200" alt="MiniMax M4 实验短片《合焦》"></a><br><a href="cases/minimax-m4-hejiao-short.md">MiniMax M4 实验短片《合焦》</a> · 👍 18</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ayi-ainotes-minimax-m4-pelican-styles"><img src="assets/thumbs/ayi-ainotes-minimax-m4-pelican-styles.jpg" width="200" alt="MiniMax M4: 17-Style Interactive Pelican-on-a-Bicycle Page"></a><br><a href="cases/ayi-ainotes-minimax-m4-pelican-styles.md">MiniMax M4: 17-Style Interactive Pelican-on-a-Bicycle Page</a> · 👍 28</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-bicycle-rides-pelican-game"><img src="assets/thumbs/minimax-m4-bicycle-rides-pelican-game.jpg" width="200" alt="A Game Where the Bicycle Rides the Pelican"></a><br><a href="cases/minimax-m4-bicycle-rides-pelican-game.md">A Game Where the Bicycle Rides the Pelican</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/trikcode-minimax-m4-110271"><img src="assets/thumbs/trikcode-minimax-m4-110271.jpg" width="200" alt="MiniMax M4 可玩 3D 浏览器游戏"></a><br><a href="cases/trikcode-minimax-m4-110271.md">MiniMax M4 可玩 3D 浏览器游戏</a> · 👍 35</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nft-chen-minimax-m4-west-lake-paper"><img src="assets/thumbs/nft-chen-minimax-m4-west-lake-paper.jpg" width="200" alt="MiniMax M4 Paper-Art Hangzhou West Lake"></a><br><a href="cases/nft-chen-minimax-m4-west-lake-paper.md">MiniMax M4 Paper-Art Hangzhou West Lake</a> · 👍 29</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nft-chen-minimax-m4-west-lake-paper"><img src="assets/thumbs/nft-chen-minimax-m4-west-lake-paper.jpg" width="200" alt="MiniMax M4 Paper-Art Hangzhou West Lake"></a><br><a href="cases/nft-chen-minimax-m4-west-lake-paper.md">MiniMax M4 Paper-Art Hangzhou West Lake</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-bp-petrol-station-blender"><img src="assets/thumbs/minimax-m4-bp-petrol-station-blender.jpg" width="200" alt="MiniMax M4 用 Blender 搭建的 BP 加油站场景"></a><br><a href="cases/minimax-m4-bp-petrol-station-blender.md">MiniMax M4 用 Blender 搭建的 BP 加油站场景</a> · 👍 19</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-cyberpunk-neon-racer"><img src="assets/thumbs/minimax-m4-cyberpunk-neon-racer.jpg" width="200" alt="MiniMax M4 写出赛博雨夜 3D 霓虹赛车"></a><br><a href="cases/minimax-m4-cyberpunk-neon-racer.md">MiniMax M4 写出赛博雨夜 3D 霓虹赛车</a> · 👍 18</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xagentera-minimax-m4-sagrada-familia-morning"><img src="assets/thumbs/0xagentera-minimax-m4-sagrada-familia-morning.jpg" width="200" alt="MiniMax M4 Morning Light in the Sagrada Família"></a><br><a href="cases/0xagentera-minimax-m4-sagrada-familia-morning.md">MiniMax M4 Morning Light in the Sagrada Família</a> · 👍 7</td>
@@ -155,7 +154,7 @@ MiniMax M4 side by side with other models. Each comparison also appears in the o
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones whose original post reached our likes, views or heat bar (at least 100 points, likes + 2 × bookmarks).
 
 ## Credit and removal
 
