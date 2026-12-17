@@ -9,7 +9,7 @@
 | Model | [MiniMax M4](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@AYi_AInotes](https://x.com/AYi_AInotes) |
-| Original post | 121k views · 305 likes · 43 reposts · 168 bookmarks · 81 replies (as of 2026-12-16) |
+| Original post | 122k views · 303 likes · 43 reposts · 168 bookmarks · 81 replies (as of 2026-12-17) |
 
 ## Prompt
 
