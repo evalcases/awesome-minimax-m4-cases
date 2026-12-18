@@ -10,7 +10,7 @@ umorakk gave MiniMax M4 and Kimi K3.1 Pro the same Three.js brief for a jelly is
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@umorakk](https://x.com/umorakk) |
-| Original post | 5.9k views · 62 likes · 2 reposts · 1 bookmarks · 0 replies (as of 2026-12-17) |
+| Original post | 5.9k views · 62 likes · 2 reposts · 1 bookmarks · 0 replies (as of 2026-12-18) |
 
 ## Side-by-side output
 
