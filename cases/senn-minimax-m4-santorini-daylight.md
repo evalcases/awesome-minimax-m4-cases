@@ -9,7 +9,7 @@ senn_official had MiniMax M4 build a full day in Santorini in one live browser t
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@senn_official](https://x.com/senn_official) |
-| Original post | 13k views · 37 likes · 3 reposts · 12 bookmarks · 7 replies (as of 2026-12-18) |
+| Original post | 13k views · 35 likes · 3 reposts · 12 bookmarks · 7 replies (as of 2026-12-19) |
 
 ## Output
 
