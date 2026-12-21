@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Models | [MiniMax M4](../README.md) vs [Claude Opus 5.6](https://www.evalcases.com/models/claude-opus-5-6) |
+| Models | [MiniMax M4](../README.md) vs [Claude Opus 5.6](https://github.com/evalcases/awesome-claude-opus-5-6-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | Shader |
 | Author | [@vib3coded](https://x.com/vib3coded) |
