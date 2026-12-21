@@ -9,7 +9,7 @@ Stacked comparison of a rainy night Chinese courtyard with neon lights and tradi
 | Models | [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) vs [MiniMax M4](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@leo114119](https://x.com/leo114119) |
-| Original post | 9.8k views · 58 likes · 2 reposts · 9 bookmarks · 22 replies (as of 2026-12-20) |
+| Original post | 9.8k views · 58 likes · 2 reposts · 9 bookmarks · 22 replies (as of 2026-12-21) |
 
 ## Side-by-side output
 

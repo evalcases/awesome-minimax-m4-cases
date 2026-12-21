@@ -9,7 +9,7 @@ Side-by-side voxel scenes of gardens with pagodas, bridges and waterfalls: MiniM
 | Models | [MiniMax M4](../README.md) vs [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@notjazii](https://x.com/notjazii) |
-| Original post | 10k views · 161 likes · 2 reposts · 20 bookmarks · 26 replies (as of 2026-12-20) |
+| Original post | 10k views · 161 likes · 2 reposts · 20 bookmarks · 26 replies (as of 2026-12-21) |
 
 ## Side-by-side output
 
