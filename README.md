@@ -57,8 +57,8 @@ The best real-world MiniMax M4 outputs people posted, picked by [EvalCases](http
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-spine-short-film"><img src="assets/thumbs/minimax-m4-spine-short-film.jpg" width="200" alt="MiniMax M4 独立完成 24 秒短片《脊》"></a><br><a href="cases/minimax-m4-spine-short-film.md">MiniMax M4 独立完成 24 秒短片《脊》</a> · 👍 48</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nft-chen-minimax-m4-eight-artistic-pelican"><img src="assets/thumbs/nft-chen-minimax-m4-eight-artistic-pelican.jpg" width="200" alt="MiniMax M4 百变鹈鹕：一只车轮穿越八个艺术世界"></a><br><a href="cases/nft-chen-minimax-m4-eight-artistic-pelican.md">MiniMax M4 百变鹈鹕：一只车轮穿越八个艺术世界</a> · 👍 65</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kunal-twts-minimax-m4-golden-hour-haul"><img src="assets/thumbs/kunal-twts-minimax-m4-golden-hour-haul.jpg" width="200" alt="MiniMax M4 Golden Hour Haul Forest Delivery"></a><br><a href="cases/kunal-twts-minimax-m4-golden-hour-haul.md">MiniMax M4 Golden Hour Haul Forest Delivery</a> · 👍 80</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nft-chen-minimax-m4-eight-artistic-pelican"><img src="assets/thumbs/nft-chen-minimax-m4-eight-artistic-pelican.jpg" width="200" alt="MiniMax M4 百变鹈鹕：一只车轮穿越八个艺术世界"></a><br><a href="cases/nft-chen-minimax-m4-eight-artistic-pelican.md">MiniMax M4 百变鹈鹕：一只车轮穿越八个艺术世界</a> · 👍 65</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kaiven-minimax-m4-cybertruck-teardown"><img src="assets/thumbs/kaiven-minimax-m4-cybertruck-teardown.jpg" width="200" alt="A Cybertruck Taken Apart Into 16 Systems"></a><br><a href="cases/kaiven-minimax-m4-cybertruck-teardown.md">A Cybertruck Taken Apart Into 16 Systems</a> · 👍 34</td>
 </tr>
 <tr>
