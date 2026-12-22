@@ -9,7 +9,7 @@ Same prompt, two 30-second ink animations of 江雪: MiniMax M4 on top, GPT-6.3 
 | Models | [MiniMax M4](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@i](https://x.com/i) |
-| Original post | 102k views · 130 likes · 16 reposts · 134 bookmarks · 30 replies (as of 2026-12-21) |
+| Original post | 102k views · 130 likes · 16 reposts · 134 bookmarks · 30 replies (as of 2026-12-22) |
 
 ## Side-by-side output
 
