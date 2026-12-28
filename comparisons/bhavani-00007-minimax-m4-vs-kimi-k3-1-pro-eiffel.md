@@ -6,7 +6,7 @@ Bhavani_00007 asked MiniMax M4 and Kimi K3.1 Pro to build an AAA photorealistic 
 
 | | |
 |---|---|
-| Models | [MiniMax M4](../README.md) vs [Kimi K3.1 Pro](https://www.evalcases.com/models/kimi-k3-1-pro) |
+| Models | [MiniMax M4](../README.md) vs [Kimi K3.1 Pro](https://github.com/evalcases/awesome-kimi-k3-1-pro-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@Bhavani_00007](https://x.com/Bhavani_00007) |

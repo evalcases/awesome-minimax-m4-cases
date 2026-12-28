@@ -6,7 +6,7 @@ umorakk gave MiniMax M4 and Kimi K3.1 Pro the same Three.js brief for a jelly is
 
 | | |
 |---|---|
-| Models | [MiniMax M4](../README.md) vs [Kimi K3.1 Pro](https://www.evalcases.com/models/kimi-k3-1-pro) |
+| Models | [MiniMax M4](../README.md) vs [Kimi K3.1 Pro](https://github.com/evalcases/awesome-kimi-k3-1-pro-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@umorakk](https://x.com/umorakk) |
