@@ -10,7 +10,7 @@ A snowy downhill browser game where Santa rides a longboard, dodges obstacles, a
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@0xGoldTooth](https://x.com/0xGoldTooth) |
-| Original post | 13k views · 51 likes · 0 reposts · 40 bookmarks · 13 replies (as of 2026-12-29) |
+| Original post | 13k views · 51 likes · 0 reposts · 40 bookmarks · 13 replies (as of 2026-12-30) |
 
 ## Prompt
 
