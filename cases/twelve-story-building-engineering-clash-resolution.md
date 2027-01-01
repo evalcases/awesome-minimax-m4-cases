@@ -9,7 +9,7 @@ An interactive engineering model of a twelve-story commercial building exposes i
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@maindrovex](https://x.com/maindrovex) |
-| Original post | 8.2k views · 171 likes · 10 reposts · 127 bookmarks · 24 replies (as of 2026-12-31) |
+| Original post | 11k views · 242 likes · 13 reposts · 158 bookmarks · 27 replies (as of 2027-01-01) |
 
 ## Output
 
