@@ -10,7 +10,7 @@ A collaborative design tool lets multiple users create, move, and snap shapes on
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Tags | One-shot |
 | Author | [@trikcode](https://x.com/trikcode) |
-| Original post | 18k views · 277 likes · 15 reposts · 32 bookmarks · 12 replies (as of 2026-12-31) |
+| Original post | 18k views · 276 likes · 15 reposts · 32 bookmarks · 12 replies (as of 2027-01-01) |
 
 ## Output
 
