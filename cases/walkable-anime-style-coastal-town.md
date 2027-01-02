@@ -9,7 +9,7 @@ A tour through a walkable anime-style town shows modular houses, a bridge, fores
 | Model | [MiniMax M4](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@nicky_tengku](https://x.com/nicky_tengku) |
-| Original post | 3.1k views · 78 likes · 1 reposts · 67 bookmarks · 3 replies (as of 2027-01-01) |
+| Original post | 13k views · 322 likes · 7 reposts · 248 bookmarks · 14 replies (as of 2027-01-02) |
 
 ## Output
 
